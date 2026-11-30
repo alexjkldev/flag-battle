@@ -1,6 +1,6 @@
 # Zásady ochrany osobných údajov
 
-*12. novembra 2026*
+*30. novembra 2026*
 
 Tieto Zásady ochrany osobných údajov vysvetľujú, ako sa spracúvajú osobné údaje pri používaní mobilnej aplikácie Flag Battle („Aplikácia").
 
@@ -24,6 +24,7 @@ Aplikácia využíva nasledujúce služby, ktoré spracúvajú údaje, ako sú i
 - **Unity Ads** — zobrazuje reklamy prostredníctvom mediácie Unity LevelPlay alebo AdMob. Zbiera reklamný identifikátor, informácie o zariadení, interakcie s reklamami a diagnostiku SDK. [Zásady ochrany osobných údajov Unity](https://unity.com/legal/privacy-policy)
 - **Liftoff Monetize (Vungle)** — zobrazuje reklamy prostredníctvom mediácie Unity LevelPlay alebo AdMob. Zbiera reklamný identifikátor, informácie o zariadení, interakcie s reklamami a diagnostiku SDK. [Zásady ochrany osobných údajov Liftoff](https://liftoff.io/privacy-policy/)
 - **Pangle** (Bytedance Pte. Ltd., Singapur) — zobrazuje reklamy prostredníctvom mediácie Unity LevelPlay alebo AdMob. Zbiera reklamný identifikátor, IP adresu a z nej odvodenú približnú polohu, informácie o zariadení, interakcie s reklamami a diagnostiku SDK. [Zásady ochrany osobných údajov Pangle](https://www.pangleglobal.com/privacy/enduser-en)
+- **Yandex Ads** (Yandex Europe AG, Švajčiarsko) — zobrazuje reklamy prostredníctvom mediácie Unity LevelPlay. Zbiera reklamný identifikátor, IP adresu, informácie o zariadení (vrátane mobilného operátora), interakcie s reklamami a diagnostiku SDK vrátane hlásení o zlyhaniach vlastného SDK (Yandex AppMetrica). [Zásady ochrany osobných údajov Yandex Ads](https://yandex.com/legal/international_ads_privacy_policy/en/)
 - **RevenueCat** — spracúva nákupy predplatného, uchováva históriu vašich nákupov a prideľuje anonymný identifikátor používateľa aplikácie. V systéme iOS dostáva aj reklamnú atribúciu od spoločnosti Apple (či bola Aplikácia nainštalovaná z kampane Apple Ads a z ktorej kampane a kľúčového slova), aby sme mohli merať našu vlastnú reklamu. [Zásady ochrany osobných údajov RevenueCat](https://www.revenuecat.com/privacy)
 - **Firebase (Google)**:
   - *Crashlytics* — správy o pádoch a chybách: výpisy zásobníka, verzia operačného systému, model zariadenia, identifikátor inštalácie.
@@ -63,7 +64,7 @@ V systéme iOS si personalizované reklamy vyžadujú aj vaše povolenie prostre
 
 ## Prenosy do tretích krajín
 
-Niektoré z uvedených služieb spracúvajú údaje mimo Európskeho hospodárskeho priestoru, najmä v Spojených štátoch (Google, Unity, Liftoff, RevenueCat) a v Singapure a Spojených štátoch (Pangle), a spoločnosti z ich skupín a ich poskytovatelia služieb môžu k údajom pristupovať z iných krajín. Takéto prenosy sa zakladajú na Rámci ochrany osobných údajov medzi EÚ a USA (EU–US Data Privacy Framework), ak je príjemca certifikovaný, alebo na štandardných zmluvných doložkách Európskej komisie.
+Niektoré z uvedených služieb spracúvajú údaje mimo Európskeho hospodárskeho priestoru, najmä v Spojených štátoch (Google, Unity, Liftoff, RevenueCat) a v Singapure a Spojených štátoch (Pangle) a vo Švajčiarsku a Rusku (Yandex), a spoločnosti z ich skupín a ich poskytovatelia služieb môžu k údajom pristupovať z iných krajín. Takéto prenosy sa zakladajú na Rámci ochrany osobných údajov medzi EÚ a USA (EU–US Data Privacy Framework), ak je príjemca certifikovaný, alebo na štandardných zmluvných doložkách Európskej komisie.
 
 ## Doba uchovávania
 

@@ -1,6 +1,6 @@
 # Tietosuojakäytäntö
 
-*12. marraskuuta 2026*
+*30. marraskuuta 2026*
 
 Tämä tietosuojakäytäntö kertoo, miten henkilötietoja käsitellään, kun käytät Flag Battle -mobiilisovellusta ("Sovellus").
 
@@ -24,6 +24,7 @@ Sovellus käyttää seuraavia palveluja, jotka käsittelevät esimerkiksi laitet
 - **Unity Ads** — näyttää mainoksia Unity LevelPlay- tai AdMob-välityksen kautta. Kerää mainostunnisteen, laitetietoja, tietoa mainosvuorovaikutuksista sekä SDK-diagnostiikkaa. [Unityn tietosuojakäytäntö](https://unity.com/legal/privacy-policy)
 - **Liftoff Monetize (Vungle)** — näyttää mainoksia Unity LevelPlay- tai AdMob-välityksen kautta. Kerää mainostunnisteen, laitetietoja, tietoa mainosvuorovaikutuksista sekä SDK-diagnostiikkaa. [Liftoffin tietosuojakäytäntö](https://liftoff.io/privacy-policy/)
 - **Pangle** (Bytedance Pte. Ltd., Singapore) — näyttää mainoksia Unity LevelPlay- tai AdMob-välityksen kautta. Kerää mainostunnisteen, IP-osoitteen ja siitä päätellyn likimääräisen sijainnin, laitetietoja, tietoa mainosvuorovaikutuksista sekä SDK-diagnostiikkaa. [Panglen tietosuojakäytäntö](https://www.pangleglobal.com/privacy/enduser-en)
+- **Yandex Ads** (Yandex Europe AG, Sveitsi) — näyttää mainoksia Unity LevelPlay -välityksen kautta. Kerää mainostunnisteen, IP-osoitteen, laitetietoja (mukaan lukien matkapuhelinoperaattorin), tietoa mainosvuorovaikutuksista sekä SDK-diagnostiikkaa, mukaan lukien oman SDK:nsa kaatumisraportit (Yandex AppMetrica). [Yandex Adsin tietosuojakäytäntö](https://yandex.com/legal/international_ads_privacy_policy/en/)
 - **RevenueCat** — käsittelee tilausostot, tallentaa ostohistoriasi ja antaa anonyymin sovelluskäyttäjätunnisteen. iOS:ssä se saa lisäksi Applen mainosattribuution (onko Sovellus asennettu Apple Ads -kampanjasta sekä mistä kampanjasta ja hakusanasta), jotta voimme mitata omaa mainontaamme. [RevenueCatin tietosuojakäytäntö](https://www.revenuecat.com/privacy)
 - **Firebase (Google)**:
   - *Crashlytics* — kaatumis- ja virheraportit: pinojäljet, käyttöjärjestelmän versio, laitemalli, asennustunniste.
@@ -63,7 +64,7 @@ iOS-laitteilla personoidut mainokset edellyttävät lisäksi lupaasi App Trackin
 
 ## Tietojen siirrot
 
-Osa edellä mainituista palveluista käsittelee tietoja Euroopan talousalueen ulkopuolella, erityisesti Yhdysvalloissa (Google, Unity, Liftoff, RevenueCat) sekä Singaporessa ja Yhdysvalloissa (Pangle), ja niiden konserniyhtiöt ja palveluntarjoajat voivat käsitellä tietoja muista maista käsin. Siirrot perustuvat EU:n ja Yhdysvaltojen väliseen tietosuojakehykseen (EU–US Data Privacy Framework), jos vastaanottaja on sertifioitu sen mukaisesti, tai Euroopan komission vakiosopimuslausekkeisiin.
+Osa edellä mainituista palveluista käsittelee tietoja Euroopan talousalueen ulkopuolella, erityisesti Yhdysvalloissa (Google, Unity, Liftoff, RevenueCat) sekä Singaporessa ja Yhdysvalloissa (Pangle) sekä Sveitsissä ja Venäjällä (Yandex), ja niiden konserniyhtiöt ja palveluntarjoajat voivat käsitellä tietoja muista maista käsin. Siirrot perustuvat EU:n ja Yhdysvaltojen väliseen tietosuojakehykseen (EU–US Data Privacy Framework), jos vastaanottaja on sertifioitu sen mukaisesti, tai Euroopan komission vakiosopimuslausekkeisiin.
 
 ## Säilytysajat
 

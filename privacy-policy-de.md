@@ -1,6 +1,6 @@
 # Datenschutzrichtlinie
 
-*12. November 2026*
+*30. November 2026*
 
 Diese Datenschutzrichtlinie erläutert, wie personenbezogene Daten verarbeitet werden, wenn Sie die mobile App Flag Battle („die App") nutzen.
 
@@ -24,6 +24,7 @@ Die App verwendet die folgenden Dienste, die Daten wie Gerätekennungen (Werbe-I
 - **Unity Ads** — liefert Werbung über die Mediation von Unity LevelPlay oder AdMob. Erfasst Werbe-ID, Geräteinformationen, Werbeinteraktionen und SDK-Diagnosedaten. [Unity Datenschutzerklärung](https://unity.com/legal/privacy-policy)
 - **Liftoff Monetize (Vungle)** — liefert Werbung über die Mediation von Unity LevelPlay oder AdMob. Erfasst Werbe-ID, Geräteinformationen, Werbeinteraktionen und SDK-Diagnosedaten. [Liftoff Datenschutzerklärung](https://liftoff.io/privacy-policy/)
 - **Pangle** (Bytedance Pte. Ltd., Singapur) — liefert Werbung über die Mediation von Unity LevelPlay oder AdMob. Erfasst Werbe-ID, IP-Adresse und den daraus abgeleiteten ungefähren Standort, Geräteinformationen, Werbeinteraktionen und SDK-Diagnosedaten. [Pangle Datenschutzerklärung](https://www.pangleglobal.com/privacy/enduser-en)
+- **Yandex Ads** (Yandex Europe AG, Schweiz) — liefert Werbung über die Mediation von Unity LevelPlay. Erfasst Werbe-ID, IP-Adresse, Geräteinformationen (einschließlich Mobilfunkanbieter), Werbeinteraktionen und SDK-Diagnosedaten, einschließlich Absturzberichten zum eigenen SDK (Yandex AppMetrica). [Yandex Ads Datenschutzerklärung](https://yandex.com/legal/international_ads_privacy_policy/en/)
 - **RevenueCat** — wickelt Abonnementkäufe ab, speichert Ihren Kaufverlauf und vergibt eine anonyme App-Nutzer-ID. Unter iOS erhält es außerdem Apples Werbezuordnung (ob die App über eine Apple-Ads-Kampagne installiert wurde und über welche Kampagne und welches Suchwort), damit wir unsere eigene Werbung messen können. [RevenueCat Datenschutzerklärung](https://www.revenuecat.com/privacy)
 - **Firebase (Google)**:
   - *Crashlytics* — Absturz- und Fehlerberichte: Stacktraces, Betriebssystemversion, Gerätemodell, Installations-ID.
@@ -63,7 +64,7 @@ Unter iOS erfordert personalisierte Werbung zusätzlich Ihre Erlaubnis über App
 
 ## Übermittlung in Drittländer
 
-Einige der oben genannten Dienste verarbeiten Daten außerhalb des Europäischen Wirtschaftsraums, insbesondere in den USA (Google, Unity, Liftoff, RevenueCat) sowie in Singapur und den USA (Pangle); ihre Konzerngesellschaften und Dienstleister können aus weiteren Ländern auf Daten zugreifen. Solche Übermittlungen stützen sich auf das EU-US Data Privacy Framework, sofern der Empfänger danach zertifiziert ist, oder auf die Standardvertragsklauseln der Europäischen Kommission.
+Einige der oben genannten Dienste verarbeiten Daten außerhalb des Europäischen Wirtschaftsraums, insbesondere in den USA (Google, Unity, Liftoff, RevenueCat) sowie in Singapur und den USA (Pangle) sowie in der Schweiz und Russland (Yandex); ihre Konzerngesellschaften und Dienstleister können aus weiteren Ländern auf Daten zugreifen. Solche Übermittlungen stützen sich auf das EU-US Data Privacy Framework, sofern der Empfänger danach zertifiziert ist, oder auf die Standardvertragsklauseln der Europäischen Kommission.
 
 ## Speicherdauer
 

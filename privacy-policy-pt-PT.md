@@ -1,6 +1,6 @@
 # Política de Privacidade
 
-*12 de novembro de 2026*
+*30 de novembro de 2026*
 
 Esta Política de Privacidade explica como os dados pessoais são tratados quando utiliza a aplicação móvel Flag Battle ("a App").
 
@@ -24,6 +24,7 @@ A App utiliza os seguintes serviços, que tratam dados como identificadores do d
 - **Unity Ads** — apresenta anúncios através da mediação do Unity LevelPlay ou do AdMob. Recolhe o ID de publicidade, informações do dispositivo, interações com anúncios e diagnósticos do SDK. [Política de Privacidade da Unity](https://unity.com/legal/privacy-policy)
 - **Liftoff Monetize (Vungle)** — apresenta anúncios através da mediação do Unity LevelPlay ou do AdMob. Recolhe o ID de publicidade, informações do dispositivo, interações com anúncios e diagnósticos do SDK. [Política de Privacidade da Liftoff](https://liftoff.io/privacy-policy/)
 - **Pangle** (Bytedance Pte. Ltd., Singapura) — apresenta anúncios através da mediação do Unity LevelPlay ou do AdMob. Recolhe o ID de publicidade, o endereço IP e a localização aproximada dele derivada, informações do dispositivo, interações com anúncios e diagnósticos do SDK. [Política de Privacidade da Pangle](https://www.pangleglobal.com/privacy/enduser-en)
+- **Yandex Ads** (Yandex Europe AG, Suíça) — apresenta anúncios através da mediação do Unity LevelPlay. Recolhe o ID de publicidade, o endereço IP, informações do dispositivo (incluindo o operador móvel), interações com anúncios e diagnósticos do SDK, incluindo relatórios de falhas do próprio SDK (Yandex AppMetrica). [Política de Privacidade da Yandex Ads](https://yandex.com/legal/international_ads_privacy_policy/en/)
 - **RevenueCat** — processa compras de subscrições, guarda o seu histórico de compras e atribui um ID de utilizador anónimo. No iOS, recebe também a atribuição de anúncios da Apple (se a App foi instalada a partir de uma campanha do Apple Ads, e de que campanha e palavra-chave) para que possamos medir a nossa própria publicidade. [Política de Privacidade da RevenueCat](https://www.revenuecat.com/privacy)
 - **Firebase (Google)**:
   - *Crashlytics* — relatórios de falhas e erros: rastreios de pilha, versão do sistema operativo, modelo do dispositivo, ID de instalação.
@@ -63,7 +64,7 @@ No iOS, os anúncios personalizados exigem também a sua autorização através 
 
 ## Transferências internacionais
 
-Alguns dos serviços acima tratam dados fora do Espaço Económico Europeu, em particular nos Estados Unidos (Google, Unity, Liftoff, RevenueCat) e em Singapura e nos Estados Unidos (Pangle), e as empresas dos respetivos grupos e os seus prestadores de serviços podem aceder aos dados a partir de outros países. Estas transferências baseiam-se no Quadro de Privacidade de Dados UE-EUA (EU–US Data Privacy Framework), quando o destinatário está certificado, ou nas cláusulas contratuais-tipo da Comissão Europeia.
+Alguns dos serviços acima tratam dados fora do Espaço Económico Europeu, em particular nos Estados Unidos (Google, Unity, Liftoff, RevenueCat) e em Singapura e nos Estados Unidos (Pangle), e na Suíça e na Rússia (Yandex), e as empresas dos respetivos grupos e os seus prestadores de serviços podem aceder aos dados a partir de outros países. Estas transferências baseiam-se no Quadro de Privacidade de Dados UE-EUA (EU–US Data Privacy Framework), quando o destinatário está certificado, ou nas cláusulas contratuais-tipo da Comissão Europeia.
 
 ## Prazos de conservação
 

@@ -1,6 +1,6 @@
 # Personvernerklæring
 
-*12. november 2026*
+*30. november 2026*
 
 Denne personvernerklæringen forklarer hvordan personopplysninger behandles når du bruker mobilappen Flag Battle ("Appen").
 
@@ -24,6 +24,7 @@ Appen bruker følgende tjenester, som behandler data som enhetsidentifikatorer (
 - **Unity Ads** — viser annonser via Unity LevelPlay- eller AdMob-mediering. Samler inn annonse-ID, enhetsinformasjon, annonseinteraksjoner og SDK-diagnostikk. [Unitys personvernregler](https://unity.com/legal/privacy-policy)
 - **Liftoff Monetize (Vungle)** — viser annonser via Unity LevelPlay- eller AdMob-mediering. Samler inn annonse-ID, enhetsinformasjon, annonseinteraksjoner og SDK-diagnostikk. [Liftoffs personvernregler](https://liftoff.io/privacy-policy/)
 - **Pangle** (Bytedance Pte. Ltd., Singapore) — viser annonser via Unity LevelPlay- eller AdMob-mediering. Samler inn annonse-ID, IP-adresse og omtrentlig posisjon utledet fra den, enhetsinformasjon, annonseinteraksjoner og SDK-diagnostikk. [Pangles personvernregler](https://www.pangleglobal.com/privacy/enduser-en)
+- **Yandex Ads** (Yandex Europe AG, Sveits) — viser annonser via Unity LevelPlay-mediering. Samler inn annonse-ID, IP-adresse, enhetsinformasjon (inkludert mobiloperatør), annonseinteraksjoner og SDK-diagnostikk, inkludert krasjrapporter for sitt eget SDK (Yandex AppMetrica). [Yandex Ads personvernregler](https://yandex.com/legal/international_ads_privacy_policy/en/)
 - **RevenueCat** — behandler abonnementskjøp, lagrer kjøpshistorikken din og tildeler en anonym app-bruker-ID. På iOS mottar den også Apples annonseattribusjon (om Appen ble installert fra en Apple Ads-kampanje, og fra hvilken kampanje og hvilket søkeord), slik at vi kan måle vår egen annonsering. [RevenueCats personvernerklæring](https://www.revenuecat.com/privacy)
 - **Firebase (Google)**:
   - *Crashlytics* — krasj- og feilrapporter: stakkspor, operativsystemversjon, enhetsmodell, installasjons-ID.
@@ -63,7 +64,7 @@ På iOS krever personlig tilpassede annonser også din tillatelse via App Tracki
 
 ## Overføring til tredjeland
 
-Noen av tjenestene over behandler data utenfor Det europeiske økonomiske samarbeidsområdet, særlig i USA (Google, Unity, Liftoff, RevenueCat) og i Singapore og USA (Pangle), og konsernselskapene og tjenesteleverandørene deres kan få tilgang til data fra andre land. Slike overføringer bygger på EU–US Data Privacy Framework når mottakeren er sertifisert under det, eller på EU-kommisjonens standardavtaler (standard contractual clauses).
+Noen av tjenestene over behandler data utenfor Det europeiske økonomiske samarbeidsområdet, særlig i USA (Google, Unity, Liftoff, RevenueCat) og i Singapore og USA (Pangle), og i Sveits og Russland (Yandex), og konsernselskapene og tjenesteleverandørene deres kan få tilgang til data fra andre land. Slike overføringer bygger på EU–US Data Privacy Framework når mottakeren er sertifisert under det, eller på EU-kommisjonens standardavtaler (standard contractual clauses).
 
 ## Lagringstid
 

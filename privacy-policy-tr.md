@@ -1,6 +1,6 @@
 # Gizlilik Politikası
 
-*12 Kasım 2026*
+*30 Kasım 2026*
 
 Bu Gizlilik Politikası, Flag Battle mobil uygulamasını ("Uygulama") kullandığınızda kişisel verilerin nasıl işlendiğini açıklar.
 
@@ -24,6 +24,7 @@ Uygulama, cihaz tanımlayıcıları (reklam kimliği, kurulum kimliği), IP adre
 - **Unity Ads** — Unity LevelPlay veya AdMob uyumlulaştırması aracılığıyla reklam gösterir. Reklam kimliği, cihaz bilgileri, reklam etkileşimleri ve SDK tanılama verilerini toplar. [Unity Gizlilik Politikası](https://unity.com/legal/privacy-policy)
 - **Liftoff Monetize (Vungle)** — Unity LevelPlay veya AdMob uyumlulaştırması aracılığıyla reklam gösterir. Reklam kimliği, cihaz bilgileri, reklam etkileşimleri ve SDK tanılama verilerini toplar. [Liftoff Gizlilik Politikası](https://liftoff.io/privacy-policy/)
 - **Pangle** (Bytedance Pte. Ltd., Singapur) — Unity LevelPlay veya AdMob uyumlulaştırması aracılığıyla reklam gösterir. Reklam kimliği, IP adresi ve buradan çıkarılan yaklaşık konum, cihaz bilgileri, reklam etkileşimleri ve SDK tanılama verilerini toplar. [Pangle Gizlilik Politikası](https://www.pangleglobal.com/privacy/enduser-en)
+- **Yandex Ads** (Yandex Europe AG, İsviçre) — Unity LevelPlay uyumlulaştırması aracılığıyla reklam gösterir. Reklam kimliği, IP adresi, cihaz bilgileri (mobil operatör dahil), reklam etkileşimleri ve kendi SDK'sının kilitlenme raporları dahil SDK tanılama verilerini (Yandex AppMetrica) toplar. [Yandex Ads Gizlilik Politikası](https://yandex.com/legal/international_ads_privacy_policy/en/)
 - **RevenueCat** — abonelik satın alımlarını işler, satın alma geçmişinizi saklar ve anonim bir uygulama kullanıcı kimliği atar. iOS'ta, kendi reklamlarımızı ölçebilmemiz için Apple'ın reklam ilişkilendirme verilerini de alır (Uygulamanın bir Apple Ads kampanyasından yüklenip yüklenmediği ve hangi kampanya ve anahtar kelimeden geldiği). [RevenueCat Gizlilik Politikası](https://www.revenuecat.com/privacy)
 - **Firebase (Google)**:
   - *Crashlytics* — çökme ve hata raporları: yığın izleri, işletim sistemi sürümü, cihaz modeli, kurulum kimliği.
@@ -63,7 +64,7 @@ iOS'te kişiselleştirilmiş reklamlar ayrıca App Tracking Transparency üzerin
 
 ## Uluslararası Aktarımlar
 
-Yukarıdaki hizmetlerin bazıları verileri Avrupa Ekonomik Alanı dışında, özellikle Amerika Birleşik Devletleri'nde (Google, Unity, Liftoff, RevenueCat) ve Singapur ile Amerika Birleşik Devletleri'nde (Pangle) işler; bu şirketlerin grup şirketleri ve hizmet sağlayıcıları verilere başka ülkelerden erişebilir. Bu aktarımlar, alıcı sertifikalıysa AB–ABD Veri Gizliliği Çerçevesi'ne (EU–US Data Privacy Framework) veya Avrupa Komisyonu'nun Standart Sözleşme Maddelerine dayanır.
+Yukarıdaki hizmetlerin bazıları verileri Avrupa Ekonomik Alanı dışında, özellikle Amerika Birleşik Devletleri'nde (Google, Unity, Liftoff, RevenueCat) ve Singapur ile Amerika Birleşik Devletleri'nde (Pangle) ve İsviçre ile Rusya'da (Yandex) işler; bu şirketlerin grup şirketleri ve hizmet sağlayıcıları verilere başka ülkelerden erişebilir. Bu aktarımlar, alıcı sertifikalıysa AB–ABD Veri Gizliliği Çerçevesi'ne (EU–US Data Privacy Framework) veya Avrupa Komisyonu'nun Standart Sözleşme Maddelerine dayanır.
 
 ## Saklama Süreleri
 

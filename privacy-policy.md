@@ -1,6 +1,6 @@
 # Privacy Policy
 
-*Last updated: November 12, 2026*
+*Last updated: November 30, 2026*
 
 This Privacy Policy explains how personal data is processed when you use the Flag Battle mobile app ("the App").
 
@@ -24,6 +24,7 @@ The App uses the following services, which process data such as device identifie
 - **Unity Ads** — serves ads through Unity LevelPlay or AdMob mediation. Collects advertising ID, device information, ad interactions and SDK diagnostics. [Unity Privacy Policy](https://unity.com/legal/privacy-policy)
 - **Liftoff Monetize (Vungle)** — serves ads through Unity LevelPlay or AdMob mediation. Collects advertising ID, device information, ad interactions and SDK diagnostics. [Liftoff Privacy Policy](https://liftoff.io/privacy-policy/)
 - **Pangle** (Bytedance Pte. Ltd., Singapore) — serves ads through Unity LevelPlay or AdMob mediation. Collects advertising ID, IP address and approximate location derived from it, device information, ad interactions and SDK diagnostics. [Pangle Privacy Policy](https://www.pangleglobal.com/privacy/enduser-en)
+- **Yandex Ads** (Yandex Europe AG, Switzerland) — serves ads through Unity LevelPlay mediation. Collects advertising ID, IP address, device information (including mobile operator), ad interactions and SDK diagnostics, including crash reports of its own SDK (Yandex AppMetrica). [Yandex Ads Privacy Policy](https://yandex.com/legal/international_ads_privacy_policy/en/)
 - **RevenueCat** — processes subscription purchases, stores your purchase history and assigns an anonymous app user ID. On iOS it also receives Apple's ad attribution (whether the App was installed from an Apple Ads campaign, and which campaign and keyword) so we can measure our own advertising. [RevenueCat Privacy Policy](https://www.revenuecat.com/privacy)
 - **Firebase (Google)**:
   - *Crashlytics* — crash and error reports: stack traces, OS version, device model, installation identifier.
@@ -63,7 +64,7 @@ On iOS, personalised ads also require your permission through App Tracking Trans
 
 ## International Transfers
 
-Some of the services above process data outside the European Economic Area, in particular in the United States (Google, Unity, Liftoff, RevenueCat) and in Singapore and the United States (Pangle), and their group companies and service providers may access data from other countries. Such transfers rely on the EU–US Data Privacy Framework where the recipient is certified under it, or on the European Commission's Standard Contractual Clauses.
+Some of the services above process data outside the European Economic Area, in particular in the United States (Google, Unity, Liftoff, RevenueCat) and in Singapore and the United States (Pangle) and in Switzerland and Russia (Yandex), and their group companies and service providers may access data from other countries. Such transfers rely on the EU–US Data Privacy Framework where the recipient is certified under it, or on the European Commission's Standard Contractual Clauses.
 
 ## Retention
 

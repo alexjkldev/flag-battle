@@ -1,6 +1,6 @@
 # Integritetspolicy
 
-*12 november 2026*
+*30 november 2026*
 
 Denna integritetspolicy förklarar hur personuppgifter behandlas när du använder mobilappen Flag Battle ("Appen").
 
@@ -24,6 +24,7 @@ Appen använder följande tjänster, som behandlar uppgifter som enhetsidentifie
 - **Unity Ads** — visar annonser via Unity LevelPlay- eller AdMob-medling. Samlar in annons-ID, enhetsinformation, annonsinteraktioner och SDK-diagnostik. [Unitys integritetspolicy](https://unity.com/legal/privacy-policy)
 - **Liftoff Monetize (Vungle)** — visar annonser via Unity LevelPlay- eller AdMob-medling. Samlar in annons-ID, enhetsinformation, annonsinteraktioner och SDK-diagnostik. [Liftoffs integritetspolicy](https://liftoff.io/privacy-policy/)
 - **Pangle** (Bytedance Pte. Ltd., Singapore) — visar annonser via Unity LevelPlay- eller AdMob-medling. Samlar in annons-ID, IP-adress och den ungefärliga plats som härleds från den, enhetsinformation, annonsinteraktioner och SDK-diagnostik. [Pangles integritetspolicy](https://www.pangleglobal.com/privacy/enduser-en)
+- **Yandex Ads** (Yandex Europe AG, Schweiz) — visar annonser via Unity LevelPlay-medling. Samlar in annons-ID, IP-adress, enhetsinformation (inklusive mobiloperatör), annonsinteraktioner och SDK-diagnostik, inklusive kraschrapporter för sitt eget SDK (Yandex AppMetrica). [Yandex Ads integritetspolicy](https://yandex.com/legal/international_ads_privacy_policy/en/)
 - **RevenueCat** — hanterar prenumerationsköp, lagrar din köphistorik och tilldelar ett anonymt app-användar-ID. På iOS tar den även emot Apples annonsattribution (om Appen installerades från en Apple Ads-kampanj, och från vilken kampanj och vilket sökord) så att vi kan mäta vår egen annonsering. [RevenueCats integritetspolicy](https://www.revenuecat.com/privacy)
 - **Firebase (Google)**:
   - *Crashlytics* — krasch- och felrapporter: stackspår, operativsystemversion, enhetsmodell, installations-ID.
@@ -63,7 +64,7 @@ På iOS kräver personanpassade annonser även ditt tillstånd via App Tracking 
 
 ## Överföringar till tredjeland
 
-Vissa av tjänsterna ovan behandlar uppgifter utanför Europeiska ekonomiska samarbetsområdet, särskilt i USA (Google, Unity, Liftoff, RevenueCat) samt i Singapore och USA (Pangle), och deras koncernbolag och tjänsteleverantörer kan komma åt uppgifter från andra länder. Sådana överföringar grundar sig på EU–US Data Privacy Framework när mottagaren är certifierad enligt det, eller på Europeiska kommissionens standardavtalsklausuler.
+Vissa av tjänsterna ovan behandlar uppgifter utanför Europeiska ekonomiska samarbetsområdet, särskilt i USA (Google, Unity, Liftoff, RevenueCat) samt i Singapore och USA (Pangle) samt i Schweiz och Ryssland (Yandex), och deras koncernbolag och tjänsteleverantörer kan komma åt uppgifter från andra länder. Sådana överföringar grundar sig på EU–US Data Privacy Framework när mottagaren är certifierad enligt det, eller på Europeiska kommissionens standardavtalsklausuler.
 
 ## Lagringstid
 

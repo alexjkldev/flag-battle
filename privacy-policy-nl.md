@@ -1,6 +1,6 @@
 # Privacybeleid
 
-*12 november 2026*
+*30 november 2026*
 
 Dit Privacybeleid legt uit hoe persoonsgegevens worden verwerkt wanneer u de mobiele app Flag Battle ("de App") gebruikt.
 
@@ -24,6 +24,7 @@ De App maakt gebruik van de volgende diensten, die gegevens verwerken zoals appa
 - **Unity Ads** — toont advertenties via Unity LevelPlay- of AdMob-mediatie. Verzamelt advertentie-ID, apparaatgegevens, advertentie-interacties en SDK-diagnostiek. [Unity Privacybeleid](https://unity.com/legal/privacy-policy)
 - **Liftoff Monetize (Vungle)** — toont advertenties via Unity LevelPlay- of AdMob-mediatie. Verzamelt advertentie-ID, apparaatgegevens, advertentie-interacties en SDK-diagnostiek. [Liftoff Privacybeleid](https://liftoff.io/privacy-policy/)
 - **Pangle** (Bytedance Pte. Ltd., Singapore) — toont advertenties via Unity LevelPlay- of AdMob-mediatie. Verzamelt advertentie-ID, IP-adres en de daaruit afgeleide bij benadering bepaalde locatie, apparaatgegevens, advertentie-interacties en SDK-diagnostiek. [Pangle Privacybeleid](https://www.pangleglobal.com/privacy/enduser-en)
+- **Yandex Ads** (Yandex Europe AG, Zwitserland) — toont advertenties via Unity LevelPlay-mediatie. Verzamelt advertentie-ID, IP-adres, apparaatgegevens (inclusief mobiele provider), advertentie-interacties en SDK-diagnostiek, inclusief crashrapporten van de eigen SDK (Yandex AppMetrica). [Yandex Ads Privacybeleid](https://yandex.com/legal/international_ads_privacy_policy/en/)
 - **RevenueCat** — verwerkt abonnementsaankopen, bewaart uw aankoopgeschiedenis en kent een anonieme app-gebruikers-ID toe. Op iOS ontvangt het ook de advertentie-attributie van Apple (of de App is geïnstalleerd via een Apple Ads-campagne, en via welke campagne en welk zoekwoord), zodat we onze eigen advertenties kunnen meten. [RevenueCat Privacybeleid](https://www.revenuecat.com/privacy)
 - **Firebase (Google)**:
   - *Crashlytics* — crash- en foutrapporten: stacktraces, versie van het besturingssysteem, apparaatmodel, installatie-ID.
@@ -63,7 +64,7 @@ Op iOS is voor gepersonaliseerde advertenties ook uw toestemming via App Trackin
 
 ## Internationale doorgifte
 
-Sommige van de bovenstaande diensten verwerken gegevens buiten de Europese Economische Ruimte, met name in de Verenigde Staten (Google, Unity, Liftoff, RevenueCat) en in Singapore en de Verenigde Staten (Pangle), en hun groepsmaatschappijen en dienstverleners kunnen vanuit andere landen toegang krijgen tot gegevens. Deze doorgiften zijn gebaseerd op het EU-VS-gegevensprivacykader (EU–US Data Privacy Framework) als de ontvanger daarvoor gecertificeerd is, of op de modelcontractbepalingen van de Europese Commissie.
+Sommige van de bovenstaande diensten verwerken gegevens buiten de Europese Economische Ruimte, met name in de Verenigde Staten (Google, Unity, Liftoff, RevenueCat) en in Singapore en de Verenigde Staten (Pangle), en in Zwitserland en Rusland (Yandex), en hun groepsmaatschappijen en dienstverleners kunnen vanuit andere landen toegang krijgen tot gegevens. Deze doorgiften zijn gebaseerd op het EU-VS-gegevensprivacykader (EU–US Data Privacy Framework) als de ontvanger daarvoor gecertificeerd is, of op de modelcontractbepalingen van de Europese Commissie.
 
 ## Bewaartermijnen
 
