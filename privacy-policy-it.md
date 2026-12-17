@@ -1,6 +1,6 @@
 # Informativa sulla privacy
 
-*30 novembre 2026*
+*17 dicembre 2026*
 
 La presente Informativa sulla privacy spiega come vengono trattati i dati personali quando utilizzi l'app mobile Flag Battle ("l'App").
 
@@ -24,6 +24,7 @@ L'App utilizza i seguenti servizi, che trattano dati come identificatori del dis
 - **Unity Ads** — mostra annunci tramite la mediazione di Unity LevelPlay o AdMob. Raccoglie l'ID pubblicità, informazioni sul dispositivo, interazioni con gli annunci e dati diagnostici dell'SDK. [Informativa sulla privacy di Unity](https://unity.com/legal/privacy-policy)
 - **Liftoff Monetize (Vungle)** — mostra annunci tramite la mediazione di Unity LevelPlay o AdMob. Raccoglie l'ID pubblicità, informazioni sul dispositivo, interazioni con gli annunci e dati diagnostici dell'SDK. [Informativa sulla privacy di Liftoff](https://liftoff.io/privacy-policy/)
 - **Pangle** (Bytedance Pte. Ltd., Singapore) — mostra annunci tramite la mediazione di Unity LevelPlay o AdMob. Raccoglie l'ID pubblicità, l'indirizzo IP e la posizione approssimativa ricavata da esso, informazioni sul dispositivo, interazioni con gli annunci e dati diagnostici dell'SDK. [Informativa sulla privacy di Pangle](https://www.pangleglobal.com/privacy/enduser-en)
+- **InMobi** (InMobi Technology Services Pte. Ltd., Singapore) — mostra annunci tramite la mediazione di Unity LevelPlay. Raccoglie l'ID pubblicità, l'indirizzo IP e la posizione approssimativa ricavata da esso, informazioni sul dispositivo, interazioni con gli annunci e dati diagnostici dell'SDK. [Informativa sulla privacy di InMobi](https://advertising.inmobi.com/privacy-policy)
 - **Yandex Ads** (Yandex Europe AG, Svizzera) — mostra annunci tramite la mediazione di Unity LevelPlay. Raccoglie l'ID pubblicità, l'indirizzo IP, informazioni sul dispositivo (incluso l'operatore mobile), interazioni con gli annunci e dati diagnostici dell'SDK, inclusi i rapporti sugli arresti anomali del proprio SDK (Yandex AppMetrica). [Informativa sulla privacy di Yandex Ads](https://yandex.com/legal/international_ads_privacy_policy/en/)
 - **RevenueCat** — elabora gli acquisti degli abbonamenti, conserva la cronologia degli acquisti e assegna un ID utente anonimo. Su iOS riceve inoltre l'attribuzione pubblicitaria di Apple (se l'App è stata installata da una campagna Apple Ads, e da quale campagna e parola chiave) per consentirci di misurare la nostra pubblicità. [Informativa sulla privacy di RevenueCat](https://www.revenuecat.com/privacy)
 - **Firebase (Google)**:
@@ -64,7 +65,7 @@ Su iOS, gli annunci personalizzati richiedono anche la tua autorizzazione tramit
 
 ## Trasferimenti internazionali
 
-Alcuni dei servizi sopra elencati trattano dati al di fuori dello Spazio economico europeo, in particolare negli Stati Uniti (Google, Unity, Liftoff, RevenueCat) e a Singapore e negli Stati Uniti (Pangle), e in Svizzera e Russia (Yandex), e le società del loro gruppo e i loro fornitori possono accedere ai dati da altri Paesi. Tali trasferimenti si basano sul Quadro UE-USA per la protezione dei dati (EU–US Data Privacy Framework), se il destinatario è certificato, oppure sulle clausole contrattuali tipo della Commissione europea.
+Alcuni dei servizi sopra elencati trattano dati al di fuori dello Spazio economico europeo, in particolare negli Stati Uniti (Google, Unity, Liftoff, RevenueCat) e a Singapore e negli Stati Uniti (Pangle), a Singapore (InMobi), e in Svizzera e Russia (Yandex), e le società del loro gruppo e i loro fornitori possono accedere ai dati da altri Paesi. Tali trasferimenti si basano sul Quadro UE-USA per la protezione dei dati (EU–US Data Privacy Framework), se il destinatario è certificato, oppure sulle clausole contrattuali tipo della Commissione europea.
 
 ## Conservazione
 

@@ -1,6 +1,6 @@
 # 隐私政策
 
-*2026年11月30日*
+*2026年12月17日*
 
 本隐私政策说明在您使用移动应用 Flag Battle（以下简称"本应用"）时，个人数据是如何被处理的。
 
@@ -24,6 +24,7 @@
 - **Unity Ads** — 通过 Unity LevelPlay 或 AdMob 中介投放广告。收集广告 ID、设备信息、广告互动以及 SDK 诊断信息。[Unity 隐私政策](https://unity.com/legal/privacy-policy)
 - **Liftoff Monetize (Vungle)** — 通过 Unity LevelPlay 或 AdMob 中介投放广告。收集广告 ID、设备信息、广告互动以及 SDK 诊断信息。[Liftoff 隐私政策](https://liftoff.io/privacy-policy/)
 - **Pangle**（Bytedance Pte. Ltd.，新加坡）— 通过 Unity LevelPlay 或 AdMob 中介投放广告。收集广告 ID、IP 地址及据此推断的大致位置、设备信息、广告互动以及 SDK 诊断信息。[Pangle 隐私政策](https://www.pangleglobal.com/privacy/enduser-en)
+- **InMobi**（InMobi Technology Services Pte. Ltd.，新加坡）— 通过 Unity LevelPlay 中介投放广告。收集广告 ID、IP 地址及据此推断的大致位置、设备信息、广告互动以及 SDK 诊断信息。[InMobi 隐私政策](https://advertising.inmobi.com/privacy-policy)
 - **Yandex Ads**（Yandex Europe AG，瑞士）— 通过 Unity LevelPlay 中介投放广告。收集广告 ID、IP 地址、设备信息（包括移动运营商）、广告互动以及 SDK 诊断信息（包括其自身 SDK 的崩溃报告，Yandex AppMetrica）。[Yandex Ads 隐私政策](https://yandex.com/legal/international_ads_privacy_policy/en/)
 - **RevenueCat** — 处理订阅购买，保存您的购买记录，并分配匿名的应用用户 ID。在 iOS 上，它还会接收 Apple 的广告归因信息（本应用是否通过 Apple Ads 广告系列安装，以及来自哪个广告系列和关键词），以便我们衡量自己的广告效果。[RevenueCat 隐私政策](https://www.revenuecat.com/privacy)
 - **Firebase（Google）**：
@@ -64,7 +65,7 @@
 
 ## 跨境传输
 
-上述部分服务在欧洲经济区以外处理数据，特别是在美国（Google、Unity、Liftoff、RevenueCat）以及新加坡和美国（Pangle），以及瑞士和俄罗斯（Yandex），其集团公司和服务提供商可能从其他国家访问数据。如接收方已获认证，此类传输依据欧美数据隐私框架（EU–US Data Privacy Framework）进行，否则依据欧盟委员会的标准合同条款进行。
+上述部分服务在欧洲经济区以外处理数据，特别是在美国（Google、Unity、Liftoff、RevenueCat）以及新加坡和美国（Pangle）、新加坡（InMobi），以及瑞士和俄罗斯（Yandex），其集团公司和服务提供商可能从其他国家访问数据。如接收方已获认证，此类传输依据欧美数据隐私框架（EU–US Data Privacy Framework）进行，否则依据欧盟委员会的标准合同条款进行。
 
 ## 保存期限
 

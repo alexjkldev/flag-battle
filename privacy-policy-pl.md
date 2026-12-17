@@ -1,6 +1,6 @@
 # Polityka prywatności
 
-*30 listopada 2026 r.*
+*17 grudnia 2026 r.*
 
 Niniejsza Polityka prywatności wyjaśnia, w jaki sposób przetwarzane są dane osobowe podczas korzystania z aplikacji mobilnej Flag Battle („Aplikacja").
 
@@ -24,6 +24,7 @@ Aplikacja korzysta z następujących usług, które przetwarzają dane takie jak
 - **Unity Ads** — wyświetla reklamy za pośrednictwem mediacji Unity LevelPlay lub AdMob. Zbiera identyfikator reklamowy, informacje o urządzeniu, interakcje z reklamami i dane diagnostyczne SDK. [Polityka prywatności Unity](https://unity.com/legal/privacy-policy)
 - **Liftoff Monetize (Vungle)** — wyświetla reklamy za pośrednictwem mediacji Unity LevelPlay lub AdMob. Zbiera identyfikator reklamowy, informacje o urządzeniu, interakcje z reklamami i dane diagnostyczne SDK. [Polityka prywatności Liftoff](https://liftoff.io/privacy-policy/)
 - **Pangle** (Bytedance Pte. Ltd., Singapur) — wyświetla reklamy za pośrednictwem mediacji Unity LevelPlay lub AdMob. Zbiera identyfikator reklamowy, adres IP i ustaloną na jego podstawie przybliżoną lokalizację, informacje o urządzeniu, interakcje z reklamami i dane diagnostyczne SDK. [Polityka prywatności Pangle](https://www.pangleglobal.com/privacy/enduser-en)
+- **InMobi** (InMobi Technology Services Pte. Ltd., Singapur) — wyświetla reklamy za pośrednictwem mediacji Unity LevelPlay. Zbiera identyfikator reklamowy, adres IP i ustaloną na jego podstawie przybliżoną lokalizację, informacje o urządzeniu, interakcje z reklamami i dane diagnostyczne SDK. [Polityka prywatności InMobi](https://advertising.inmobi.com/privacy-policy)
 - **Yandex Ads** (Yandex Europe AG, Szwajcaria) — wyświetla reklamy za pośrednictwem mediacji Unity LevelPlay. Zbiera identyfikator reklamowy, adres IP, informacje o urządzeniu (w tym operatora komórkowego), interakcje z reklamami i dane diagnostyczne SDK, w tym raporty o awariach własnego SDK (Yandex AppMetrica). [Polityka prywatności Yandex Ads](https://yandex.com/legal/international_ads_privacy_policy/en/)
 - **RevenueCat** — obsługuje zakupy subskrypcji, przechowuje historię Twoich zakupów i przypisuje anonimowy identyfikator użytkownika aplikacji. W systemie iOS otrzymuje również dane atrybucji reklam od Apple (czy Aplikacja została zainstalowana z kampanii Apple Ads oraz z jakiej kampanii i słowa kluczowego), abyśmy mogli mierzyć skuteczność naszych własnych reklam. [Polityka prywatności RevenueCat](https://www.revenuecat.com/privacy)
 - **Firebase (Google)**:
@@ -64,7 +65,7 @@ W systemie iOS reklamy spersonalizowane wymagają również Twojego zezwolenia w
 
 ## Przekazywanie danych do państw trzecich
 
-Niektóre z powyższych usług przetwarzają dane poza Europejskim Obszarem Gospodarczym, w szczególności w Stanach Zjednoczonych (Google, Unity, Liftoff, RevenueCat) oraz w Singapurze i Stanach Zjednoczonych (Pangle) oraz w Szwajcarii i Rosji (Yandex), a spółki z ich grup i ich usługodawcy mogą uzyskiwać dostęp do danych z innych krajów. Takie przekazywanie odbywa się na podstawie Ramowego porozumienia UE–USA w sprawie ochrony danych (EU–US Data Privacy Framework), jeśli odbiorca posiada certyfikację, lub na podstawie standardowych klauzul umownych Komisji Europejskiej.
+Niektóre z powyższych usług przetwarzają dane poza Europejskim Obszarem Gospodarczym, w szczególności w Stanach Zjednoczonych (Google, Unity, Liftoff, RevenueCat) oraz w Singapurze i Stanach Zjednoczonych (Pangle), w Singapurze (InMobi) oraz w Szwajcarii i Rosji (Yandex), a spółki z ich grup i ich usługodawcy mogą uzyskiwać dostęp do danych z innych krajów. Takie przekazywanie odbywa się na podstawie Ramowego porozumienia UE–USA w sprawie ochrony danych (EU–US Data Privacy Framework), jeśli odbiorca posiada certyfikację, lub na podstawie standardowych klauzul umownych Komisji Europejskiej.
 
 ## Okres przechowywania
 

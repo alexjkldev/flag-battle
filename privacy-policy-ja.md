@@ -1,6 +1,6 @@
 # プライバシーポリシー
 
-*2026年11月30日*
+*2026年12月17日*
 
 本プライバシーポリシーは、モバイルアプリ「Flag Battle」（以下「本アプリ」）をご利用いただく際に、個人データがどのように処理されるかを説明するものです。
 
@@ -24,6 +24,7 @@
 - **Unity Ads** — Unity LevelPlay または AdMob のメディエーション経由で広告を配信します。広告ID、デバイス情報、広告とのやり取り、SDK診断情報を収集します。[Unity プライバシーポリシー](https://unity.com/legal/privacy-policy)
 - **Liftoff Monetize (Vungle)** — Unity LevelPlay または AdMob のメディエーション経由で広告を配信します。広告ID、デバイス情報、広告とのやり取り、SDK診断情報を収集します。[Liftoff プライバシーポリシー](https://liftoff.io/privacy-policy/)
 - **Pangle**（Bytedance Pte. Ltd.、シンガポール）— Unity LevelPlay または AdMob のメディエーション経由で広告を配信します。広告ID、IPアドレスおよびそこから推定されるおおよその位置情報、デバイス情報、広告とのやり取り、SDK診断情報を収集します。[Pangle プライバシーポリシー](https://www.pangleglobal.com/privacy/enduser-en)
+- **InMobi**（InMobi Technology Services Pte. Ltd.、シンガポール）— Unity LevelPlay のメディエーション経由で広告を配信します。広告ID、IPアドレスおよびそこから推定されるおおよその位置情報、デバイス情報、広告とのやり取り、SDK診断情報を収集します。[InMobi プライバシーポリシー](https://advertising.inmobi.com/privacy-policy)
 - **Yandex Ads**（Yandex Europe AG、スイス）— Unity LevelPlay のメディエーション経由で広告を配信します。広告ID、IPアドレス、デバイス情報（携帯通信事業者を含む）、広告とのやり取り、SDK診断情報（自社SDKのクラッシュレポートを含む、Yandex AppMetrica）を収集します。[Yandex Ads プライバシーポリシー](https://yandex.com/legal/international_ads_privacy_policy/en/)
 - **RevenueCat** — サブスクリプションの購入を処理し、購入履歴を保存し、匿名のアプリユーザーIDを割り当てます。iOS では、当社自身の広告効果を測定するため、Apple の広告アトリビューション（本アプリが Apple Ads のキャンペーン経由でインストールされたか、またどのキャンペーンとキーワードによるものか）も受け取ります。[RevenueCat プライバシーポリシー](https://www.revenuecat.com/privacy)
 - **Firebase（Google）**：
@@ -64,7 +65,7 @@ iOSでは、パーソナライズ広告にApp Tracking Transparencyによるお�
 
 ## 国外へのデータ移転
 
-上記のサービスの一部は、欧州経済領域外、特に米国（Google、Unity、Liftoff、RevenueCat）ならびにシンガポールおよび米国（Pangle）、ならびにスイスおよびロシア（Yandex）でデータを処理し、各社のグループ会社やサービスプロバイダーが他の国からデータにアクセスする場合があります。これらの移転は、受領者が認証を受けている場合はEU–US Data Privacy Frameworkに、それ以外の場合は欧州委員会の標準契約条項に基づいて行われます。
+上記のサービスの一部は、欧州経済領域外、特に米国（Google、Unity、Liftoff、RevenueCat）ならびにシンガポールおよび米国（Pangle）、シンガポール（InMobi）、ならびにスイスおよびロシア（Yandex）でデータを処理し、各社のグループ会社やサービスプロバイダーが他の国からデータにアクセスする場合があります。これらの移転は、受領者が認証を受けている場合はEU–US Data Privacy Frameworkに、それ以外の場合は欧州委員会の標準契約条項に基づいて行われます。
 
 ## 保存期間
 
