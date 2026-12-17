@@ -25,6 +25,7 @@ Aplikasi menggunakan layanan berikut, yang memproses data seperti pengenal peran
 - **Liftoff Monetize (Vungle)** — menayangkan iklan melalui mediasi Unity LevelPlay atau AdMob. Mengumpulkan ID iklan, informasi perangkat, interaksi iklan, dan diagnostik SDK. [Kebijakan Privasi Liftoff](https://liftoff.io/privacy-policy/)
 - **Pangle** (Bytedance Pte. Ltd., Singapura) — menayangkan iklan melalui mediasi Unity LevelPlay atau AdMob. Mengumpulkan ID iklan, alamat IP dan perkiraan lokasi yang diturunkan darinya, informasi perangkat, interaksi iklan, dan diagnostik SDK. [Kebijakan Privasi Pangle](https://www.pangleglobal.com/privacy/enduser-en)
 - **InMobi** (InMobi Technology Services Pte. Ltd., Singapura) — menayangkan iklan melalui mediasi Unity LevelPlay. Mengumpulkan ID iklan, alamat IP dan perkiraan lokasi yang diturunkan darinya, informasi perangkat, interaksi iklan, dan diagnostik SDK. [Kebijakan Privasi InMobi](https://advertising.inmobi.com/privacy-policy)
+- **BIGO Ads** (Empathy Technology Pte. Ltd., Singapura) — menayangkan iklan melalui mediasi Unity LevelPlay. Mengumpulkan ID iklan, alamat IP dan perkiraan lokasi yang diturunkan darinya, informasi perangkat, interaksi iklan, dan diagnostik SDK. [Kebijakan Privasi BIGO Ads](https://www.bigossp.com/agreement/privacyPolicy)
 - **Yandex Ads** (Yandex Europe AG, Swiss) — menayangkan iklan melalui mediasi Unity LevelPlay. Mengumpulkan ID iklan, alamat IP, informasi perangkat (termasuk operator seluler), interaksi iklan, dan diagnostik SDK, termasuk laporan crash SDK-nya sendiri (Yandex AppMetrica). [Kebijakan Privasi Yandex Ads](https://yandex.com/legal/international_ads_privacy_policy/en/)
 - **RevenueCat** — memproses pembelian langganan, menyimpan riwayat pembelian Anda, dan menetapkan ID pengguna aplikasi anonim. Di iOS, RevenueCat juga menerima atribusi iklan dari Apple (apakah Aplikasi diinstal dari kampanye Apple Ads, serta dari kampanye dan kata kunci mana) agar kami dapat mengukur iklan kami sendiri. [Kebijakan Privasi RevenueCat](https://www.revenuecat.com/privacy)
 - **Firebase (Google)**:
@@ -65,7 +66,7 @@ Di iOS, iklan yang dipersonalisasi juga memerlukan izin Anda melalui App Trackin
 
 ## Transfer Internasional
 
-Beberapa layanan di atas memproses data di luar Wilayah Ekonomi Eropa, khususnya di Amerika Serikat (Google, Unity, Liftoff, RevenueCat) serta di Singapura dan Amerika Serikat (Pangle), di Singapura (InMobi), serta di Swiss dan Rusia (Yandex), dan perusahaan grup serta penyedia layanan mereka dapat mengakses data dari negara lain. Transfer tersebut didasarkan pada EU–US Data Privacy Framework jika penerima tersertifikasi, atau pada Klausul Kontrak Standar Komisi Eropa.
+Beberapa layanan di atas memproses data di luar Wilayah Ekonomi Eropa, khususnya di Amerika Serikat (Google, Unity, Liftoff, RevenueCat) serta di Singapura dan Amerika Serikat (Pangle, BIGO Ads), di Singapura (InMobi), serta di Swiss dan Rusia (Yandex), dan perusahaan grup serta penyedia layanan mereka dapat mengakses data dari negara lain. Transfer tersebut didasarkan pada EU–US Data Privacy Framework jika penerima tersertifikasi, atau pada Klausul Kontrak Standar Komisi Eropa.
 
 ## Masa Penyimpanan
 

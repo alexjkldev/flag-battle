@@ -25,6 +25,7 @@
 - **Liftoff Monetize (Vungle)** — 透過 Unity LevelPlay 或 AdMob 中介放送廣告。收集廣告 ID、裝置資訊、廣告互動以及 SDK 診斷資訊。[Liftoff 隱私權政策](https://liftoff.io/privacy-policy/)
 - **Pangle**（Bytedance Pte. Ltd.，新加坡）— 透過 Unity LevelPlay 或 AdMob 中介放送廣告。收集廣告 ID、IP 位址及據此推斷的大致位置、裝置資訊、廣告互動以及 SDK 診斷資訊。[Pangle 隱私權政策](https://www.pangleglobal.com/privacy/enduser-en)
 - **InMobi**（InMobi Technology Services Pte. Ltd.，新加坡）— 透過 Unity LevelPlay 中介放送廣告。收集廣告 ID、IP 位址及據此推斷的大致位置、裝置資訊、廣告互動以及 SDK 診斷資訊。[InMobi 隱私權政策](https://advertising.inmobi.com/privacy-policy)
+- **BIGO Ads**（Empathy Technology Pte. Ltd.，新加坡）— 透過 Unity LevelPlay 中介放送廣告。收集廣告 ID、IP 位址及據此推斷的大致位置、裝置資訊、廣告互動以及 SDK 診斷資訊。[BIGO Ads 隱私權政策](https://www.bigossp.com/agreement/privacyPolicy)
 - **Yandex Ads**（Yandex Europe AG，瑞士）— 透過 Unity LevelPlay 中介放送廣告。收集廣告 ID、IP 位址、裝置資訊（包括行動電信業者）、廣告互動以及 SDK 診斷資訊（包括其自身 SDK 的當機報告，Yandex AppMetrica）。[Yandex Ads 隱私權政策](https://yandex.com/legal/international_ads_privacy_policy/en/)
 - **RevenueCat** — 處理訂閱購買，保存您的購買紀錄，並指派匿名的應用程式使用者 ID。在 iOS 上，它也會接收 Apple 的廣告歸因資訊（本應用程式是否透過 Apple Ads 廣告活動安裝，以及來自哪個廣告活動和關鍵字），以便我們衡量自己的廣告成效。[RevenueCat 隱私權政策](https://www.revenuecat.com/privacy)
 - **Firebase（Google）**：
@@ -65,7 +66,7 @@
 
 ## 跨境傳輸
 
-上述部分服務在歐洲經濟區以外處理資料，特別是在美國（Google、Unity、Liftoff、RevenueCat）以及新加坡和美國（Pangle）、新加坡（InMobi），以及瑞士和俄羅斯（Yandex），其集團公司和服務供應商可能從其他國家存取資料。若接收方已獲認證，此類傳輸依據歐美資料隱私框架（EU–US Data Privacy Framework）進行，否則依據歐盟執委會的標準契約條款進行。
+上述部分服務在歐洲經濟區以外處理資料，特別是在美國（Google、Unity、Liftoff、RevenueCat）以及新加坡和美國（Pangle、BIGO Ads）、新加坡（InMobi），以及瑞士和俄羅斯（Yandex），其集團公司和服務供應商可能從其他國家存取資料。若接收方已獲認證，此類傳輸依據歐美資料隱私框架（EU–US Data Privacy Framework）進行，否則依據歐盟執委會的標準契約條款進行。
 
 ## 保存期限
 

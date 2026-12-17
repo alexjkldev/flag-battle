@@ -25,6 +25,7 @@ Email: [support@alexjkl.fi](mailto:support@alexjkl.fi)
 - **Liftoff Monetize (Vungle)** — hiển thị quảng cáo thông qua dàn xếp Unity LevelPlay hoặc AdMob. Thu thập ID quảng cáo, thông tin thiết bị, tương tác quảng cáo và dữ liệu chẩn đoán SDK. [Chính Sách Quyền Riêng Tư của Liftoff](https://liftoff.io/privacy-policy/)
 - **Pangle** (Bytedance Pte. Ltd., Singapore) — hiển thị quảng cáo thông qua dàn xếp Unity LevelPlay hoặc AdMob. Thu thập ID quảng cáo, địa chỉ IP và vị trí gần đúng suy ra từ đó, thông tin thiết bị, tương tác quảng cáo và dữ liệu chẩn đoán SDK. [Chính Sách Quyền Riêng Tư của Pangle](https://www.pangleglobal.com/privacy/enduser-en)
 - **InMobi** (InMobi Technology Services Pte. Ltd., Singapore) — hiển thị quảng cáo thông qua dàn xếp Unity LevelPlay. Thu thập ID quảng cáo, địa chỉ IP và vị trí gần đúng suy ra từ đó, thông tin thiết bị, tương tác quảng cáo và dữ liệu chẩn đoán SDK. [Chính Sách Quyền Riêng Tư của InMobi](https://advertising.inmobi.com/privacy-policy)
+- **BIGO Ads** (Empathy Technology Pte. Ltd., Singapore) — hiển thị quảng cáo thông qua dàn xếp Unity LevelPlay. Thu thập ID quảng cáo, địa chỉ IP và vị trí gần đúng suy ra từ đó, thông tin thiết bị, tương tác quảng cáo và dữ liệu chẩn đoán SDK. [Chính Sách Quyền Riêng Tư của BIGO Ads](https://www.bigossp.com/agreement/privacyPolicy)
 - **Yandex Ads** (Yandex Europe AG, Thụy Sĩ) — hiển thị quảng cáo thông qua dàn xếp Unity LevelPlay. Thu thập ID quảng cáo, địa chỉ IP, thông tin thiết bị (bao gồm nhà mạng di động), tương tác quảng cáo và dữ liệu chẩn đoán SDK, bao gồm báo cáo sự cố của chính SDK đó (Yandex AppMetrica). [Chính Sách Quyền Riêng Tư của Yandex Ads](https://yandex.com/legal/international_ads_privacy_policy/en/)
 - **RevenueCat** — xử lý giao dịch mua gói đăng ký, lưu lịch sử mua hàng của bạn và gán một ID người dùng ứng dụng ẩn danh. Trên iOS, RevenueCat cũng nhận dữ liệu phân bổ quảng cáo của Apple (Ứng dụng có được cài đặt từ chiến dịch Apple Ads hay không, và từ chiến dịch, từ khóa nào) để chúng tôi có thể đo lường quảng cáo của chính mình. [Chính sách quyền riêng tư của RevenueCat](https://www.revenuecat.com/privacy)
 - **Firebase (Google)**:
@@ -65,7 +66,7 @@ Trên iOS, quảng cáo được cá nhân hóa cũng cần sự cho phép của
 
 ## Chuyển dữ liệu quốc tế
 
-Một số dịch vụ nêu trên xử lý dữ liệu bên ngoài Khu vực Kinh tế châu Âu, cụ thể là tại Hoa Kỳ (Google, Unity, Liftoff, RevenueCat) và tại Singapore và Hoa Kỳ (Pangle), tại Singapore (InMobi), và tại Thụy Sĩ và Nga (Yandex); các công ty trong tập đoàn và nhà cung cấp dịch vụ của họ có thể truy cập dữ liệu từ các quốc gia khác. Việc chuyển dữ liệu này dựa trên Khung Quyền riêng tư Dữ liệu EU–Hoa Kỳ (EU–US Data Privacy Framework) nếu bên nhận được chứng nhận, hoặc dựa trên Điều khoản Hợp đồng Tiêu chuẩn của Ủy ban châu Âu.
+Một số dịch vụ nêu trên xử lý dữ liệu bên ngoài Khu vực Kinh tế châu Âu, cụ thể là tại Hoa Kỳ (Google, Unity, Liftoff, RevenueCat) và tại Singapore và Hoa Kỳ (Pangle, BIGO Ads), tại Singapore (InMobi), và tại Thụy Sĩ và Nga (Yandex); các công ty trong tập đoàn và nhà cung cấp dịch vụ của họ có thể truy cập dữ liệu từ các quốc gia khác. Việc chuyển dữ liệu này dựa trên Khung Quyền riêng tư Dữ liệu EU–Hoa Kỳ (EU–US Data Privacy Framework) nếu bên nhận được chứng nhận, hoặc dựa trên Điều khoản Hợp đồng Tiêu chuẩn của Ủy ban châu Âu.
 
 ## Thời gian lưu trữ
 

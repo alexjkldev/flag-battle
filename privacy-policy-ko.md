@@ -25,6 +25,7 @@
 - **Liftoff Monetize (Vungle)** — Unity LevelPlay 또는 AdMob 미디에이션을 통해 광고를 게재합니다. 광고 ID, 기기 정보, 광고 상호작용 및 SDK 진단 정보를 수집합니다. [Liftoff 개인정보처리방침](https://liftoff.io/privacy-policy/)
 - **Pangle** (Bytedance Pte. Ltd., 싱가포르) — Unity LevelPlay 또는 AdMob 미디에이션을 통해 광고를 게재합니다. 광고 ID, IP 주소 및 이를 통해 추정한 대략적인 위치, 기기 정보, 광고 상호작용 및 SDK 진단 정보를 수집합니다. [Pangle 개인정보처리방침](https://www.pangleglobal.com/privacy/enduser-en)
 - **InMobi** (InMobi Technology Services Pte. Ltd., 싱가포르) — Unity LevelPlay 미디에이션을 통해 광고를 게재합니다. 광고 ID, IP 주소 및 이를 통해 추정한 대략적인 위치, 기기 정보, 광고 상호작용 및 SDK 진단 정보를 수집합니다. [InMobi 개인정보처리방침](https://advertising.inmobi.com/privacy-policy)
+- **BIGO Ads** (Empathy Technology Pte. Ltd., 싱가포르) — Unity LevelPlay 미디에이션을 통해 광고를 게재합니다. 광고 ID, IP 주소 및 이를 통해 추정한 대략적인 위치, 기기 정보, 광고 상호작용 및 SDK 진단 정보를 수집합니다. [BIGO Ads 개인정보처리방침](https://www.bigossp.com/agreement/privacyPolicy)
 - **Yandex Ads** (Yandex Europe AG, 스위스) — Unity LevelPlay 미디에이션을 통해 광고를 게재합니다. 광고 ID, IP 주소, 기기 정보(이동통신사 포함), 광고 상호작용 및 SDK 진단 정보(자체 SDK의 비정상 종료 보고서 포함, Yandex AppMetrica)를 수집합니다. [Yandex Ads 개인정보처리방침](https://yandex.com/legal/international_ads_privacy_policy/en/)
 - **RevenueCat** — 구독 구매를 처리하고 구매 내역을 저장하며 익명의 앱 사용자 ID를 부여합니다. iOS에서는 당사 자체 광고의 성과를 측정할 수 있도록 Apple의 광고 기여 정보(앱이 Apple Ads 캠페인을 통해 설치되었는지, 그리고 어떤 캠페인과 키워드를 통해서인지)도 받습니다. [RevenueCat 개인정보처리방침](https://www.revenuecat.com/privacy)
 - **Firebase (Google)**:
@@ -65,7 +66,7 @@ iOS에서는 맞춤형 광고에 App Tracking Transparency를 통한 귀하의 �
 
 ## 국외 이전
 
-위 서비스 중 일부는 유럽경제지역 밖, 특히 미국(Google, Unity, Liftoff, RevenueCat)과 싱가포르 및 미국(Pangle), 싱가포르(InMobi), 스위스 및 러시아(Yandex)에서 데이터를 처리하며, 각 사의 그룹사 및 서비스 제공업체가 다른 국가에서 데이터에 접근할 수 있습니다. 이러한 이전은 수령인이 인증을 받은 경우 EU–US Data Privacy Framework에, 그 밖의 경우 유럽연합 집행위원회의 표준계약조항에 근거합니다.
+위 서비스 중 일부는 유럽경제지역 밖, 특히 미국(Google, Unity, Liftoff, RevenueCat)과 싱가포르 및 미국(Pangle, BIGO Ads), 싱가포르(InMobi), 스위스 및 러시아(Yandex)에서 데이터를 처리하며, 각 사의 그룹사 및 서비스 제공업체가 다른 국가에서 데이터에 접근할 수 있습니다. 이러한 이전은 수령인이 인증을 받은 경우 EU–US Data Privacy Framework에, 그 밖의 경우 유럽연합 집행위원회의 표준계약조항에 근거합니다.
 
 ## 보관 기간
 
