@@ -1,6 +1,6 @@
 # Tietosuojakäytäntö
 
-*17. joulukuuta 2026*
+*Päivitetty viimeksi: 22. joulukuuta 2026*
 
 Tämä tietosuojakäytäntö kertoo, miten henkilötietoja käsitellään, kun käytät Flag Battle -mobiilisovellusta ("Sovellus").
 
@@ -8,7 +8,7 @@ Tämä tietosuojakäytäntö kertoo, miten henkilötietoja käsitellään, kun k
 
 Henkilötietojesi käsittelystä vastaava rekisterinpitäjä on:
 
-**AlexJKL Oy** (Suomi)
+**AlexJKL Oy** (Suomi)  
 Sähköposti: [support@alexjkl.fi](mailto:support@alexjkl.fi)
 
 ## Laitteellesi tallennetut tiedot
@@ -21,12 +21,13 @@ Sovellus käyttää seuraavia palveluja, jotka käsittelevät esimerkiksi laitet
 
 - **Unity LevelPlay** (Unity Technologies) — mainosvälitys: valitsee, mikä mainosverkosto näyttää kunkin mainoksen, ja mittaa mainoksia. Kerää mainostunnisteen, laitetietoja, tietoa mainosvuorovaikutuksista sekä SDK-diagnostiikkaa. [Unityn tietosuojakäytäntö](https://unity.com/legal/privacy-policy)
 - **Google AdMob** — näyttää ja mittaa mainoksia. Kerää mainostunnisteen, laitetietoja, tietoa mainosvuorovaikutuksista (klikkaukset, näyttökerrat, mitä mainoksia olet nähnyt) sekä SDK-diagnostiikkaa. [Googlen tietosuojakäytäntö](https://policies.google.com/privacy)
-- **Unity Ads** — näyttää mainoksia Unity LevelPlay- tai AdMob-välityksen kautta. Kerää mainostunnisteen, laitetietoja, tietoa mainosvuorovaikutuksista sekä SDK-diagnostiikkaa. [Unityn tietosuojakäytäntö](https://unity.com/legal/privacy-policy)
-- **Liftoff Monetize (Vungle)** — näyttää mainoksia Unity LevelPlay- tai AdMob-välityksen kautta. Kerää mainostunnisteen, laitetietoja, tietoa mainosvuorovaikutuksista sekä SDK-diagnostiikkaa. [Liftoffin tietosuojakäytäntö](https://liftoff.io/privacy-policy/)
-- **Pangle** (Bytedance Pte. Ltd., Singapore) — näyttää mainoksia Unity LevelPlay- tai AdMob-välityksen kautta. Kerää mainostunnisteen, IP-osoitteen ja siitä päätellyn likimääräisen sijainnin, laitetietoja, tietoa mainosvuorovaikutuksista sekä SDK-diagnostiikkaa. [Panglen tietosuojakäytäntö](https://www.pangleglobal.com/privacy/enduser-en)
+- **Unity Ads** — näyttää mainoksia Unity LevelPlay -välityksen kautta. Kerää mainostunnisteen, laitetietoja, tietoa mainosvuorovaikutuksista sekä SDK-diagnostiikkaa. [Unityn tietosuojakäytäntö](https://unity.com/legal/privacy-policy)
+- **Liftoff Monetize (Vungle)** — näyttää mainoksia Unity LevelPlay -välityksen kautta. Kerää mainostunnisteen, laitetietoja, tietoa mainosvuorovaikutuksista sekä SDK-diagnostiikkaa. [Liftoffin tietosuojakäytäntö](https://liftoff.io/privacy-policy/)
+- **Pangle** (Bytedance Pte. Ltd., Singapore) — näyttää mainoksia Unity LevelPlay -välityksen kautta. Kerää mainostunnisteen, IP-osoitteen ja siitä päätellyn likimääräisen sijainnin, laitetietoja, tietoa mainosvuorovaikutuksista sekä SDK-diagnostiikkaa. [Panglen tietosuojakäytäntö](https://www.pangleglobal.com/privacy/enduser-en)
 - **InMobi** (InMobi Technology Services Pte. Ltd., Singapore) — näyttää mainoksia Unity LevelPlay -välityksen kautta. Kerää mainostunnisteen, IP-osoitteen ja siitä päätellyn likimääräisen sijainnin, laitetietoja, tietoa mainosvuorovaikutuksista sekä SDK-diagnostiikkaa. [InMobin tietosuojakäytäntö](https://advertising.inmobi.com/privacy-policy)
 - **BIGO Ads** (Empathy Technology Pte. Ltd., Singapore) — näyttää mainoksia Unity LevelPlay -välityksen kautta. Kerää mainostunnisteen, IP-osoitteen ja siitä päätellyn likimääräisen sijainnin, laitetietoja, tietoa mainosvuorovaikutuksista sekä SDK-diagnostiikkaa. [BIGO Adsin tietosuojakäytäntö](https://www.bigossp.com/agreement/privacyPolicy)
 - **Yandex Ads** (Yandex Europe AG, Sveitsi) — näyttää mainoksia Unity LevelPlay -välityksen kautta. Kerää mainostunnisteen, IP-osoitteen, laitetietoja (mukaan lukien matkapuhelinoperaattorin), tietoa mainosvuorovaikutuksista sekä SDK-diagnostiikkaa, mukaan lukien oman SDK:nsa kaatumisraportit (Yandex AppMetrica). [Yandex Adsin tietosuojakäytäntö](https://yandex.com/legal/international_ads_privacy_policy/en/)
+- **Google User Messaging Platform** (Google) — näyttää suostumuslomakkeen ja tallentaa valintasi. Käsittelee laitetietoja, IP-osoitetta ja tekemiäsi valintoja. [Googlen tietosuojakäytäntö](https://policies.google.com/privacy)
 - **RevenueCat** — käsittelee tilausostot, tallentaa ostohistoriasi ja antaa anonyymin sovelluskäyttäjätunnisteen. iOS:ssä se saa lisäksi Applen mainosattribuution (onko Sovellus asennettu Apple Ads -kampanjasta sekä mistä kampanjasta ja hakusanasta), jotta voimme mitata omaa mainontaamme. [RevenueCatin tietosuojakäytäntö](https://www.revenuecat.com/privacy)
 - **Firebase (Google)**:
   - *Crashlytics* — kaatumis- ja virheraportit: pinojäljet, käyttöjärjestelmän versio, laitemalli, asennustunniste.
@@ -34,6 +35,8 @@ Sovellus käyttää seuraavia palveluja, jotka käsittelevät esimerkiksi laitet
   - *Remote Config* — hakee sovelluksen asetukset Googlen palvelimilta.
 
   [Googlen tietosuojakäytäntö](https://policies.google.com/privacy)
+
+Käynnistyessään Sovellus kysyy **App Store** (Apple) -kaupasta tai **Google Play** (Google) -kaupasta, mikä Sovelluksen versio on uusin, jotta se voi kertoa saatavilla olevasta päivityksestä. Kuten missä tahansa verkkopyynnössä, kauppa saa IP-osoitteesi ja laitteen perustiedot; Sovellus ei lähetä pyynnön mukana tunnisteita. [Applen tietosuojakäytäntö](https://www.apple.com/legal/privacy/) · [Googlen tietosuojakäytäntö](https://policies.google.com/privacy)
 
 Mainosverkostot toimivat keräämiensä tietojen itsenäisinä rekisterinpitäjinä tai, jos niiden ehdoissa niin määrätään, yhteisrekisterinpitäjinä kanssamme (esimerkiksi Pangle tietyissä käsittelytoimissa GDPR:n 26 artiklan mukaisesti). Niiden tietojenkäsittely on kuvattu tarkemmin yllä linkitetyissä tietosuojakäytännöissä.
 
@@ -55,6 +58,7 @@ Käyttämällä striimaajatilaa hyväksyt [YouTuben käyttöehdot](https://www.y
 | Kaatumisraportit ja sovelluksen asetukset | Oikeutettu etumme pitää Sovellus vakaana ja toimivana (6 artiklan 1 kohdan f alakohta) |
 | Käyttöanalytiikka | Oikeutettu etumme ymmärtää ja kehittää Sovellusta (6 artiklan 1 kohdan f alakohta) |
 | Omien mainoskampanjoidemme mittaaminen (Apple Ads -attribuutio) | Oikeutettu etumme tietää, mitkä mainoksistamme tuovat käyttäjiä Sovellukseen (6 artiklan 1 kohdan f alakohta) |
+| Päivityksistä kertominen | Oikeutettu etumme pitää Sovellus ajan tasalla (6 artiklan 1 kohdan f alakohta) |
 | Viesteihisi vastaaminen | Oikeutettu etumme vastata sinulle (6 artiklan 1 kohdan f alakohta) |
 | Striimaajatila (YouTube-lähetyksesi chatin lukeminen) | Sopimuksen täytäntöönpano kanssasi — toiminto, jonka otat käyttöön (6 artiklan 1 kohdan b alakohta); katsojien osalta, joiden viestit näytetään, oikeutettu etumme tarjota toiminto (6 artiklan 1 kohdan f alakohta) |
 
@@ -62,11 +66,13 @@ Käyttämällä striimaajatilaa hyväksyt [YouTuben käyttöehdot](https://www.y
 
 Euroopan talousalueella, Yhdistyneessä kuningaskunnassa ja Sveitsissä Sovellus pyytää suostumustasi Googlen suostumuslomakkeella ennen personoitujen mainosten näyttämistä. Voit muuttaa tai peruuttaa suostumuksesi milloin tahansa Sovelluksessa kohdassa **Asetukset → Mainosten tietosuoja-asetukset**. Suostumuksen peruuttaminen ei vaikuta ennen peruuttamista tehtyyn käsittelyyn.
 
+Joissakin Yhdysvaltain osavaltioissa voit samalla asetuksella kieltää henkilötietojesi myynnin tai jakamisen mainontaa varten.
+
 iOS-laitteilla personoidut mainokset edellyttävät lisäksi lupaasi App Tracking Transparency -toiminnon kautta. Voit muuttaa sitä iOS:n Asetukset-sovelluksessa.
 
 ## Tietojen siirrot
 
-Osa edellä mainituista palveluista käsittelee tietoja Euroopan talousalueen ulkopuolella, erityisesti Yhdysvalloissa (Google, Unity, Liftoff, RevenueCat) sekä Singaporessa ja Yhdysvalloissa (Pangle, BIGO Ads), Singaporessa (InMobi) sekä Sveitsissä ja Venäjällä (Yandex), ja niiden konserniyhtiöt ja palveluntarjoajat voivat käsitellä tietoja muista maista käsin. Siirrot perustuvat EU:n ja Yhdysvaltojen väliseen tietosuojakehykseen (EU–US Data Privacy Framework), jos vastaanottaja on sertifioitu sen mukaisesti, tai Euroopan komission vakiosopimuslausekkeisiin.
+Osa edellä mainituista palveluista käsittelee tietoja Euroopan talousalueen ulkopuolella, erityisesti Yhdysvalloissa (Google, Apple, Unity, Liftoff, RevenueCat) sekä Singaporessa ja Yhdysvalloissa (Pangle, BIGO Ads), Singaporessa (InMobi) sekä Sveitsissä ja Venäjällä (Yandex), ja niiden konserniyhtiöt ja palveluntarjoajat voivat käsitellä tietoja muista maista käsin. Siirrot perustuvat EU:n ja Yhdysvaltojen väliseen tietosuojakehykseen (EU–US Data Privacy Framework), jos vastaanottaja on sertifioitu sen mukaisesti, tai Euroopan komission vakiosopimuslausekkeisiin.
 
 ## Säilytysajat
 

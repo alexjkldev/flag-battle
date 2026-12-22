@@ -1,6 +1,6 @@
 # Gizlilik Politikası
 
-*17 Aralık 2026*
+*Son güncelleme: 22 Aralık 2026*
 
 Bu Gizlilik Politikası, Flag Battle mobil uygulamasını ("Uygulama") kullandığınızda kişisel verilerin nasıl işlendiğini açıklar.
 
@@ -8,7 +8,7 @@ Bu Gizlilik Politikası, Flag Battle mobil uygulamasını ("Uygulama") kullandı
 
 Kişisel verilerinizin işlenmesinden sorumlu veri sorumlusu:
 
-**AlexJKL Oy** (Finlandiya)
+**AlexJKL Oy** (Finlandiya)  
 E-posta: [support@alexjkl.fi](mailto:support@alexjkl.fi)
 
 ## Cihazınızda Saklanan Veriler
@@ -21,12 +21,13 @@ Uygulama, cihaz tanımlayıcıları (reklam kimliği, kurulum kimliği), IP adre
 
 - **Unity LevelPlay** (Unity Technologies) — reklam uyumlulaştırması: her reklamı hangi reklam ağının göstereceğini seçer ve reklamları ölçer. Reklam kimliği, cihaz bilgileri, reklam etkileşimleri ve SDK tanılama verilerini toplar. [Unity Gizlilik Politikası](https://unity.com/legal/privacy-policy)
 - **Google AdMob** — reklam gösterir ve ölçer. Reklam kimliği, cihaz bilgileri, reklam etkileşimleri (tıklamalar, gösterimler, hangi reklamları gördüğünüz) ve SDK tanılama verilerini toplar. [Google Gizlilik Politikası](https://policies.google.com/privacy)
-- **Unity Ads** — Unity LevelPlay veya AdMob uyumlulaştırması aracılığıyla reklam gösterir. Reklam kimliği, cihaz bilgileri, reklam etkileşimleri ve SDK tanılama verilerini toplar. [Unity Gizlilik Politikası](https://unity.com/legal/privacy-policy)
-- **Liftoff Monetize (Vungle)** — Unity LevelPlay veya AdMob uyumlulaştırması aracılığıyla reklam gösterir. Reklam kimliği, cihaz bilgileri, reklam etkileşimleri ve SDK tanılama verilerini toplar. [Liftoff Gizlilik Politikası](https://liftoff.io/privacy-policy/)
-- **Pangle** (Bytedance Pte. Ltd., Singapur) — Unity LevelPlay veya AdMob uyumlulaştırması aracılığıyla reklam gösterir. Reklam kimliği, IP adresi ve buradan çıkarılan yaklaşık konum, cihaz bilgileri, reklam etkileşimleri ve SDK tanılama verilerini toplar. [Pangle Gizlilik Politikası](https://www.pangleglobal.com/privacy/enduser-en)
+- **Unity Ads** — Unity LevelPlay uyumlulaştırması aracılığıyla reklam gösterir. Reklam kimliği, cihaz bilgileri, reklam etkileşimleri ve SDK tanılama verilerini toplar. [Unity Gizlilik Politikası](https://unity.com/legal/privacy-policy)
+- **Liftoff Monetize (Vungle)** — Unity LevelPlay uyumlulaştırması aracılığıyla reklam gösterir. Reklam kimliği, cihaz bilgileri, reklam etkileşimleri ve SDK tanılama verilerini toplar. [Liftoff Gizlilik Politikası](https://liftoff.io/privacy-policy/)
+- **Pangle** (Bytedance Pte. Ltd., Singapur) — Unity LevelPlay uyumlulaştırması aracılığıyla reklam gösterir. Reklam kimliği, IP adresi ve buradan çıkarılan yaklaşık konum, cihaz bilgileri, reklam etkileşimleri ve SDK tanılama verilerini toplar. [Pangle Gizlilik Politikası](https://www.pangleglobal.com/privacy/enduser-en)
 - **InMobi** (InMobi Technology Services Pte. Ltd., Singapur) — Unity LevelPlay uyumlulaştırması aracılığıyla reklam gösterir. Reklam kimliği, IP adresi ve buradan çıkarılan yaklaşık konum, cihaz bilgileri, reklam etkileşimleri ve SDK tanılama verilerini toplar. [InMobi Gizlilik Politikası](https://advertising.inmobi.com/privacy-policy)
 - **BIGO Ads** (Empathy Technology Pte. Ltd., Singapur) — Unity LevelPlay uyumlulaştırması aracılığıyla reklam gösterir. Reklam kimliği, IP adresi ve buradan çıkarılan yaklaşık konum, cihaz bilgileri, reklam etkileşimleri ve SDK tanılama verilerini toplar. [BIGO Ads Gizlilik Politikası](https://www.bigossp.com/agreement/privacyPolicy)
 - **Yandex Ads** (Yandex Europe AG, İsviçre) — Unity LevelPlay uyumlulaştırması aracılığıyla reklam gösterir. Reklam kimliği, IP adresi, cihaz bilgileri (mobil operatör dahil), reklam etkileşimleri ve kendi SDK'sının kilitlenme raporları dahil SDK tanılama verilerini (Yandex AppMetrica) toplar. [Yandex Ads Gizlilik Politikası](https://yandex.com/legal/international_ads_privacy_policy/en/)
+- **Google User Messaging Platform** (Google) — onay formunu gösterir ve seçimlerinizi saklar. Cihaz bilgilerini, IP adresini ve yaptığınız seçimleri işler. [Google Gizlilik Politikası](https://policies.google.com/privacy)
 - **RevenueCat** — abonelik satın alımlarını işler, satın alma geçmişinizi saklar ve anonim bir uygulama kullanıcı kimliği atar. iOS'ta, kendi reklamlarımızı ölçebilmemiz için Apple'ın reklam ilişkilendirme verilerini de alır (Uygulamanın bir Apple Ads kampanyasından yüklenip yüklenmediği ve hangi kampanya ve anahtar kelimeden geldiği). [RevenueCat Gizlilik Politikası](https://www.revenuecat.com/privacy)
 - **Firebase (Google)**:
   - *Crashlytics* — çökme ve hata raporları: yığın izleri, işletim sistemi sürümü, cihaz modeli, kurulum kimliği.
@@ -34,6 +35,8 @@ Uygulama, cihaz tanımlayıcıları (reklam kimliği, kurulum kimliği), IP adre
   - *Remote Config* — uygulama yapılandırmasını Google sunucularından alır.
 
   [Google Gizlilik Politikası](https://policies.google.com/privacy)
+
+Uygulama açılırken, güncelleme çıktığında size haber vermek için **App Store** (Apple) veya **Google Play** (Google) üzerinden Uygulamanın güncel sürümünü sorgular. İnternet üzerinden yapılan her istekte olduğu gibi mağaza IP adresinizi ve temel cihaz bilgilerini alır; Uygulama bu istekle hiçbir tanımlayıcı göndermez. [Apple Gizlilik Politikası](https://www.apple.com/legal/privacy/) · [Google Gizlilik Politikası](https://policies.google.com/privacy)
 
 Reklam ağları topladıkları veriler için bağımsız veri sorumlusu olarak veya şartlarında öngörüldüğü durumlarda bizimle birlikte ortak veri sorumlusu olarak hareket eder (örneğin Pangle, belirli işlemler için GDPR'nin 26. maddesi uyarınca). Yukarıda bağlantısı verilen gizlilik politikaları, bu işlemeyi ayrıntılı olarak açıklar.
 
@@ -55,6 +58,7 @@ Yayıncı modunu kullanarak [YouTube Hizmet Şartları](https://www.youtube.com/
 | Çökme raporlama ve uygulama yapılandırması | Uygulamanın kararlı ve doğru çalışmasına yönelik meşru menfaatimiz (md. 6(1)(f)) |
 | Kullanım analizi | Uygulamayı anlamaya ve geliştirmeye yönelik meşru menfaatimiz (md. 6(1)(f)) |
 | Kendi reklam kampanyalarımızın ölçülmesi (Apple Ads ilişkilendirmesi) | Hangi reklamlarımızın Uygulamaya kullanıcı getirdiğini bilmeye yönelik meşru menfaatimiz (md. 6(1)(f)) |
+| Güncellemelerden haberdar etme | Uygulamayı güncel tutmaya yönelik meşru menfaatimiz (md. 6(1)(f)) |
 | Mesajlarınıza yanıt verme | Size yanıt vermeye yönelik meşru menfaatimiz (md. 6(1)(f)) |
 | Yayıncı modu (YouTube yayınınızın sohbetini okuma) | Sizinle yapılan sözleşmenin ifası — açtığınız özellik (md. 6(1)(b)); mesajları gösterilen izleyiciler için bu özelliği sunmaktaki meşru menfaatimiz (md. 6(1)(f)) |
 
@@ -62,11 +66,13 @@ Yayıncı modunu kullanarak [YouTube Hizmet Şartları](https://www.youtube.com/
 
 Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de Uygulama, kişiselleştirilmiş reklamlar gösterilmeden önce Google'ın onay formu aracılığıyla onayınızı ister. Onayınızı istediğiniz zaman Uygulamada **Ayarlar → Reklam gizlilik seçenekleri** bölümünden değiştirebilir veya geri çekebilirsiniz. Onayın geri çekilmesi, öncesinde yapılan işlemeyi etkilemez.
 
+ABD'nin bazı eyaletlerinde aynı ayarı kullanarak kişisel verilerinizin reklam amacıyla satılmasını veya paylaşılmasını reddedebilirsiniz.
+
 iOS'te kişiselleştirilmiş reklamlar ayrıca App Tracking Transparency üzerinden izninizi gerektirir; bunu iOS Ayarlar uygulamasından değiştirebilirsiniz.
 
 ## Uluslararası Aktarımlar
 
-Yukarıdaki hizmetlerin bazıları verileri Avrupa Ekonomik Alanı dışında, özellikle Amerika Birleşik Devletleri'nde (Google, Unity, Liftoff, RevenueCat) ve Singapur ile Amerika Birleşik Devletleri'nde (Pangle, BIGO Ads), Singapur'da (InMobi) ve İsviçre ile Rusya'da (Yandex) işler; bu şirketlerin grup şirketleri ve hizmet sağlayıcıları verilere başka ülkelerden erişebilir. Bu aktarımlar, alıcı sertifikalıysa AB–ABD Veri Gizliliği Çerçevesi'ne (EU–US Data Privacy Framework) veya Avrupa Komisyonu'nun Standart Sözleşme Maddelerine dayanır.
+Yukarıdaki hizmetlerin bazıları verileri Avrupa Ekonomik Alanı dışında, özellikle Amerika Birleşik Devletleri'nde (Google, Apple, Unity, Liftoff, RevenueCat) ve Singapur ile Amerika Birleşik Devletleri'nde (Pangle, BIGO Ads), Singapur'da (InMobi) ve İsviçre ile Rusya'da (Yandex) işler; bu şirketlerin grup şirketleri ve hizmet sağlayıcıları verilere başka ülkelerden erişebilir. Bu aktarımlar, alıcı sertifikalıysa AB–ABD Veri Gizliliği Çerçevesi'ne (EU–US Data Privacy Framework) veya Avrupa Komisyonu'nun Standart Sözleşme Maddelerine dayanır.
 
 ## Saklama Süreleri
 

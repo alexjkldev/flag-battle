@@ -1,6 +1,6 @@
 # Integritetspolicy
 
-*17 december 2026*
+*Senast uppdaterad: 22 december 2026*
 
 Denna integritetspolicy förklarar hur personuppgifter behandlas när du använder mobilappen Flag Battle ("Appen").
 
@@ -8,7 +8,7 @@ Denna integritetspolicy förklarar hur personuppgifter behandlas när du använd
 
 Personuppgiftsansvarig för behandlingen av dina personuppgifter är:
 
-**AlexJKL Oy** (Finland)
+**AlexJKL Oy** (Finland)  
 E-post: [support@alexjkl.fi](mailto:support@alexjkl.fi)
 
 ## Uppgifter som lagras på din enhet
@@ -21,12 +21,13 @@ Appen använder följande tjänster, som behandlar uppgifter som enhetsidentifie
 
 - **Unity LevelPlay** (Unity Technologies) — annonsmedling: väljer vilket annonsnätverk som visar varje annons och mäter annonser. Samlar in annons-ID, enhetsinformation, annonsinteraktioner och SDK-diagnostik. [Unitys integritetspolicy](https://unity.com/legal/privacy-policy)
 - **Google AdMob** — visar och mäter annonser. Samlar in annons-ID, enhetsinformation, annonsinteraktioner (klick, visningar, vilka annonser du har sett) och SDK-diagnostik. [Googles integritetspolicy](https://policies.google.com/privacy)
-- **Unity Ads** — visar annonser via Unity LevelPlay- eller AdMob-medling. Samlar in annons-ID, enhetsinformation, annonsinteraktioner och SDK-diagnostik. [Unitys integritetspolicy](https://unity.com/legal/privacy-policy)
-- **Liftoff Monetize (Vungle)** — visar annonser via Unity LevelPlay- eller AdMob-medling. Samlar in annons-ID, enhetsinformation, annonsinteraktioner och SDK-diagnostik. [Liftoffs integritetspolicy](https://liftoff.io/privacy-policy/)
-- **Pangle** (Bytedance Pte. Ltd., Singapore) — visar annonser via Unity LevelPlay- eller AdMob-medling. Samlar in annons-ID, IP-adress och den ungefärliga plats som härleds från den, enhetsinformation, annonsinteraktioner och SDK-diagnostik. [Pangles integritetspolicy](https://www.pangleglobal.com/privacy/enduser-en)
+- **Unity Ads** — visar annonser via Unity LevelPlay-medling. Samlar in annons-ID, enhetsinformation, annonsinteraktioner och SDK-diagnostik. [Unitys integritetspolicy](https://unity.com/legal/privacy-policy)
+- **Liftoff Monetize (Vungle)** — visar annonser via Unity LevelPlay-medling. Samlar in annons-ID, enhetsinformation, annonsinteraktioner och SDK-diagnostik. [Liftoffs integritetspolicy](https://liftoff.io/privacy-policy/)
+- **Pangle** (Bytedance Pte. Ltd., Singapore) — visar annonser via Unity LevelPlay-medling. Samlar in annons-ID, IP-adress och den ungefärliga plats som härleds från den, enhetsinformation, annonsinteraktioner och SDK-diagnostik. [Pangles integritetspolicy](https://www.pangleglobal.com/privacy/enduser-en)
 - **InMobi** (InMobi Technology Services Pte. Ltd., Singapore) — visar annonser via Unity LevelPlay-medling. Samlar in annons-ID, IP-adress och den ungefärliga plats som härleds från den, enhetsinformation, annonsinteraktioner och SDK-diagnostik. [InMobis integritetspolicy](https://advertising.inmobi.com/privacy-policy)
 - **BIGO Ads** (Empathy Technology Pte. Ltd., Singapore) — visar annonser via Unity LevelPlay-medling. Samlar in annons-ID, IP-adress och den ungefärliga plats som härleds från den, enhetsinformation, annonsinteraktioner och SDK-diagnostik. [BIGO Ads integritetspolicy](https://www.bigossp.com/agreement/privacyPolicy)
 - **Yandex Ads** (Yandex Europe AG, Schweiz) — visar annonser via Unity LevelPlay-medling. Samlar in annons-ID, IP-adress, enhetsinformation (inklusive mobiloperatör), annonsinteraktioner och SDK-diagnostik, inklusive kraschrapporter för sitt eget SDK (Yandex AppMetrica). [Yandex Ads integritetspolicy](https://yandex.com/legal/international_ads_privacy_policy/en/)
+- **Google User Messaging Platform** (Google) — visar samtyckesformuläret och sparar dina val. Behandlar enhetsinformation, IP-adress och de val du gör. [Googles integritetspolicy](https://policies.google.com/privacy)
 - **RevenueCat** — hanterar prenumerationsköp, lagrar din köphistorik och tilldelar ett anonymt app-användar-ID. På iOS tar den även emot Apples annonsattribution (om Appen installerades från en Apple Ads-kampanj, och från vilken kampanj och vilket sökord) så att vi kan mäta vår egen annonsering. [RevenueCats integritetspolicy](https://www.revenuecat.com/privacy)
 - **Firebase (Google)**:
   - *Crashlytics* — krasch- och felrapporter: stackspår, operativsystemversion, enhetsmodell, installations-ID.
@@ -34,6 +35,8 @@ Appen använder följande tjänster, som behandlar uppgifter som enhetsidentifie
   - *Remote Config* — hämtar appens konfiguration från Googles servrar.
 
   [Googles integritetspolicy](https://policies.google.com/privacy)
+
+När Appen startar frågar den **App Store** (Apple) eller **Google Play** (Google) vilken version av Appen som är aktuell, för att kunna meddela dig när en uppdatering finns. Som vid varje förfrågan över internet får butiken din IP-adress och grundläggande enhetsinformation; Appen skickar inga identifierare med förfrågan. [Apples integritetspolicy](https://www.apple.com/legal/privacy/) · [Googles integritetspolicy](https://policies.google.com/privacy)
 
 Annonsnätverk agerar som självständigt personuppgiftsansvariga för de uppgifter de samlar in eller, där deras villkor föreskriver det, som gemensamt personuppgiftsansvariga med oss (till exempel Pangle för viss behandling enligt artikel 26 i GDPR). Deras integritetspolicyer, länkade ovan, beskriver deras behandling i detalj.
 
@@ -55,6 +58,7 @@ Genom att använda streamerläget godkänner du [YouTubes användarvillkor](http
 | Kraschrapportering och appkonfiguration | Vårt berättigade intresse av en stabil och väl fungerande App (art. 6.1 f) |
 | Användningsanalys | Vårt berättigade intresse av att förstå och förbättra Appen (art. 6.1 f) |
 | Mätning av våra egna annonskampanjer (Apple Ads-attribution) | Vårt berättigade intresse av att veta vilka av våra annonser som ger Appen nya användare (art. 6.1 f) |
+| Information om uppdateringar | Vårt berättigade intresse av att hålla Appen uppdaterad (art. 6.1 f) |
 | Svar på dina meddelanden | Vårt berättigade intresse av att svara dig (art. 6.1 f) |
 | Streamerläge (läsa chatten för din YouTube-sändning) | Fullgörande av avtal med dig — funktionen du slår på (art. 6.1 b); för tittare vars meddelanden visas, vårt berättigade intresse av att erbjuda funktionen (art. 6.1 f) |
 
@@ -62,11 +66,13 @@ Genom att använda streamerläget godkänner du [YouTubes användarvillkor](http
 
 I Europeiska ekonomiska samarbetsområdet, Storbritannien och Schweiz ber Appen om ditt samtycke via Googles samtyckesformulär innan personanpassade annonser visas. Du kan när som helst ändra eller återkalla ditt samtycke i Appen under **Inställningar → Sekretessalternativ för annonser**. Återkallelsen påverkar inte behandling som skett före återkallelsen.
 
+I vissa delstater i USA kan du använda samma inställning för att neka försäljning eller delning av dina personuppgifter för reklam.
+
 På iOS kräver personanpassade annonser även ditt tillstånd via App Tracking Transparency, som du kan ändra i iOS-appen Inställningar.
 
 ## Överföringar till tredjeland
 
-Vissa av tjänsterna ovan behandlar uppgifter utanför Europeiska ekonomiska samarbetsområdet, särskilt i USA (Google, Unity, Liftoff, RevenueCat) samt i Singapore och USA (Pangle, BIGO Ads), i Singapore (InMobi) samt i Schweiz och Ryssland (Yandex), och deras koncernbolag och tjänsteleverantörer kan komma åt uppgifter från andra länder. Sådana överföringar grundar sig på EU–US Data Privacy Framework när mottagaren är certifierad enligt det, eller på Europeiska kommissionens standardavtalsklausuler.
+Vissa av tjänsterna ovan behandlar uppgifter utanför Europeiska ekonomiska samarbetsområdet, särskilt i USA (Google, Apple, Unity, Liftoff, RevenueCat) samt i Singapore och USA (Pangle, BIGO Ads), i Singapore (InMobi) samt i Schweiz och Ryssland (Yandex), och deras koncernbolag och tjänsteleverantörer kan komma åt uppgifter från andra länder. Sådana överföringar grundar sig på EU–US Data Privacy Framework när mottagaren är certifierad enligt det, eller på Europeiska kommissionens standardavtalsklausuler.
 
 ## Lagringstid
 

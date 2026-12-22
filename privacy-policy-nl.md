@@ -1,6 +1,6 @@
 # Privacybeleid
 
-*17 december 2026*
+*Laatst bijgewerkt: 22 december 2026*
 
 Dit Privacybeleid legt uit hoe persoonsgegevens worden verwerkt wanneer u de mobiele app Flag Battle ("de App") gebruikt.
 
@@ -8,7 +8,7 @@ Dit Privacybeleid legt uit hoe persoonsgegevens worden verwerkt wanneer u de mob
 
 De verwerkingsverantwoordelijke voor uw persoonsgegevens is:
 
-**AlexJKL Oy** (Finland)
+**AlexJKL Oy** (Finland)  
 E-mail: [support@alexjkl.fi](mailto:support@alexjkl.fi)
 
 ## Gegevens op uw apparaat
@@ -21,12 +21,13 @@ De App maakt gebruik van de volgende diensten, die gegevens verwerken zoals appa
 
 - **Unity LevelPlay** (Unity Technologies) — advertentiemediatie: kiest welk advertentienetwerk elke advertentie toont en meet advertenties. Verzamelt advertentie-ID, apparaatgegevens, advertentie-interacties en SDK-diagnostiek. [Unity Privacybeleid](https://unity.com/legal/privacy-policy)
 - **Google AdMob** — toont en meet advertenties. Verzamelt advertentie-ID, apparaatgegevens, advertentie-interacties (klikken, vertoningen, welke advertenties u hebt gezien) en SDK-diagnostiek. [Privacybeleid van Google](https://policies.google.com/privacy)
-- **Unity Ads** — toont advertenties via Unity LevelPlay- of AdMob-mediatie. Verzamelt advertentie-ID, apparaatgegevens, advertentie-interacties en SDK-diagnostiek. [Unity Privacybeleid](https://unity.com/legal/privacy-policy)
-- **Liftoff Monetize (Vungle)** — toont advertenties via Unity LevelPlay- of AdMob-mediatie. Verzamelt advertentie-ID, apparaatgegevens, advertentie-interacties en SDK-diagnostiek. [Liftoff Privacybeleid](https://liftoff.io/privacy-policy/)
-- **Pangle** (Bytedance Pte. Ltd., Singapore) — toont advertenties via Unity LevelPlay- of AdMob-mediatie. Verzamelt advertentie-ID, IP-adres en de daaruit afgeleide bij benadering bepaalde locatie, apparaatgegevens, advertentie-interacties en SDK-diagnostiek. [Pangle Privacybeleid](https://www.pangleglobal.com/privacy/enduser-en)
+- **Unity Ads** — toont advertenties via Unity LevelPlay-mediatie. Verzamelt advertentie-ID, apparaatgegevens, advertentie-interacties en SDK-diagnostiek. [Unity Privacybeleid](https://unity.com/legal/privacy-policy)
+- **Liftoff Monetize (Vungle)** — toont advertenties via Unity LevelPlay-mediatie. Verzamelt advertentie-ID, apparaatgegevens, advertentie-interacties en SDK-diagnostiek. [Liftoff Privacybeleid](https://liftoff.io/privacy-policy/)
+- **Pangle** (Bytedance Pte. Ltd., Singapore) — toont advertenties via Unity LevelPlay-mediatie. Verzamelt advertentie-ID, IP-adres en de daaruit afgeleide bij benadering bepaalde locatie, apparaatgegevens, advertentie-interacties en SDK-diagnostiek. [Pangle Privacybeleid](https://www.pangleglobal.com/privacy/enduser-en)
 - **InMobi** (InMobi Technology Services Pte. Ltd., Singapore) — toont advertenties via Unity LevelPlay-mediatie. Verzamelt advertentie-ID, IP-adres en de daaruit afgeleide bij benadering bepaalde locatie, apparaatgegevens, advertentie-interacties en SDK-diagnostiek. [InMobi Privacybeleid](https://advertising.inmobi.com/privacy-policy)
 - **BIGO Ads** (Empathy Technology Pte. Ltd., Singapore) — toont advertenties via Unity LevelPlay-mediatie. Verzamelt advertentie-ID, IP-adres en de daaruit afgeleide bij benadering bepaalde locatie, apparaatgegevens, advertentie-interacties en SDK-diagnostiek. [BIGO Ads Privacybeleid](https://www.bigossp.com/agreement/privacyPolicy)
 - **Yandex Ads** (Yandex Europe AG, Zwitserland) — toont advertenties via Unity LevelPlay-mediatie. Verzamelt advertentie-ID, IP-adres, apparaatgegevens (inclusief mobiele provider), advertentie-interacties en SDK-diagnostiek, inclusief crashrapporten van de eigen SDK (Yandex AppMetrica). [Yandex Ads Privacybeleid](https://yandex.com/legal/international_ads_privacy_policy/en/)
+- **Google User Messaging Platform** (Google) — toont het toestemmingsformulier en bewaart uw keuzes. Verwerkt apparaatgegevens, IP-adres en de keuzes die u maakt. [Privacybeleid van Google](https://policies.google.com/privacy)
 - **RevenueCat** — verwerkt abonnementsaankopen, bewaart uw aankoopgeschiedenis en kent een anonieme app-gebruikers-ID toe. Op iOS ontvangt het ook de advertentie-attributie van Apple (of de App is geïnstalleerd via een Apple Ads-campagne, en via welke campagne en welk zoekwoord), zodat we onze eigen advertenties kunnen meten. [RevenueCat Privacybeleid](https://www.revenuecat.com/privacy)
 - **Firebase (Google)**:
   - *Crashlytics* — crash- en foutrapporten: stacktraces, versie van het besturingssysteem, apparaatmodel, installatie-ID.
@@ -34,6 +35,8 @@ De App maakt gebruik van de volgende diensten, die gegevens verwerken zoals appa
   - *Remote Config* — haalt de app-configuratie op van de servers van Google.
 
   [Privacybeleid van Google](https://policies.google.com/privacy)
+
+Bij het opstarten vraagt de App aan de **App Store** (Apple) of **Google Play** (Google) welke versie van de App actueel is, om u te laten weten wanneer er een update beschikbaar is. Zoals bij elk verzoek via internet ontvangt de winkel uw IP-adres en basisgegevens van het apparaat; de App stuurt daarbij geen identificatoren mee. [Privacybeleid van Apple](https://www.apple.com/legal/privacy/) · [Privacybeleid van Google](https://policies.google.com/privacy)
 
 Advertentienetwerken treden op als zelfstandige verwerkingsverantwoordelijken voor de gegevens die zij verzamelen of, waar hun voorwaarden dat bepalen, als gezamenlijke verwerkingsverantwoordelijken met ons (bijvoorbeeld Pangle voor bepaalde verwerkingen op grond van art. 26 AVG). Hun privacybeleid, hierboven gelinkt, beschrijft hun verwerking in detail.
 
@@ -55,6 +58,7 @@ Door de streamermodus te gebruiken ga je akkoord met de [Servicevoorwaarden van 
 | Crashrapportage en app-configuratie | Ons gerechtvaardigd belang bij een stabiele en goed werkende App (art. 6, lid 1, onder f) |
 | Gebruiksanalyse | Ons gerechtvaardigd belang bij het begrijpen en verbeteren van de App (art. 6, lid 1, onder f) |
 | Meten van onze eigen advertentiecampagnes (Apple Ads-attributie) | Ons gerechtvaardigd belang om te weten welke van onze advertenties gebruikers naar de App brengen (art. 6, lid 1, onder f) |
+| U informeren over updates | Ons gerechtvaardigd belang om de App actueel te houden (art. 6, lid 1, onder f) |
 | Beantwoorden van uw berichten | Ons gerechtvaardigd belang om u te antwoorden (art. 6, lid 1, onder f) |
 | Streamermodus (lezen van de chat van je YouTube-stream) | Uitvoering van een overeenkomst met jou — de functie die je inschakelt (art. 6, lid 1, onder b); voor kijkers van wie berichten worden getoond, ons gerechtvaardigd belang bij het aanbieden van die functie (art. 6, lid 1, onder f) |
 
@@ -62,11 +66,13 @@ Door de streamermodus te gebruiken ga je akkoord met de [Servicevoorwaarden van 
 
 In de Europese Economische Ruimte, het Verenigd Koninkrijk en Zwitserland vraagt de App via het toestemmingsformulier van Google om uw toestemming voordat gepersonaliseerde advertenties worden getoond. U kunt uw toestemming op elk moment wijzigen of intrekken in de App via **Instellingen → Privacyopties voor advertenties**. Het intrekken van toestemming doet geen afbreuk aan de verwerking die daarvóór heeft plaatsgevonden.
 
+In sommige Amerikaanse staten kunt u met dezelfde instelling bezwaar maken tegen de verkoop of het delen van uw persoonsgegevens voor advertenties.
+
 Op iOS is voor gepersonaliseerde advertenties ook uw toestemming via App Tracking Transparency nodig, die u kunt wijzigen in de iOS-app Instellingen.
 
 ## Internationale doorgifte
 
-Sommige van de bovenstaande diensten verwerken gegevens buiten de Europese Economische Ruimte, met name in de Verenigde Staten (Google, Unity, Liftoff, RevenueCat) en in Singapore en de Verenigde Staten (Pangle, BIGO Ads), in Singapore (InMobi), en in Zwitserland en Rusland (Yandex), en hun groepsmaatschappijen en dienstverleners kunnen vanuit andere landen toegang krijgen tot gegevens. Deze doorgiften zijn gebaseerd op het EU-VS-gegevensprivacykader (EU–US Data Privacy Framework) als de ontvanger daarvoor gecertificeerd is, of op de modelcontractbepalingen van de Europese Commissie.
+Sommige van de bovenstaande diensten verwerken gegevens buiten de Europese Economische Ruimte, met name in de Verenigde Staten (Google, Apple, Unity, Liftoff, RevenueCat) en in Singapore en de Verenigde Staten (Pangle, BIGO Ads), in Singapore (InMobi), en in Zwitserland en Rusland (Yandex), en hun groepsmaatschappijen en dienstverleners kunnen vanuit andere landen toegang krijgen tot gegevens. Deze doorgiften zijn gebaseerd op het EU-VS-gegevensprivacykader (EU–US Data Privacy Framework) als de ontvanger daarvoor gecertificeerd is, of op de modelcontractbepalingen van de Europese Commissie.
 
 ## Bewaartermijnen
 

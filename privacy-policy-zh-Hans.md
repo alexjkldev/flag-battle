@@ -1,6 +1,6 @@
 # 隐私政策
 
-*2026年12月17日*
+*最后更新：2026年12月22日*
 
 本隐私政策说明在您使用移动应用 Flag Battle（以下简称"本应用"）时，个人数据是如何被处理的。
 
@@ -8,7 +8,7 @@
 
 负责处理您个人数据的控制者为：
 
-**AlexJKL Oy**（芬兰）
+**AlexJKL Oy**（芬兰）  
 电子邮件：[support@alexjkl.fi](mailto:support@alexjkl.fi)
 
 ## 存储在您设备上的数据
@@ -21,12 +21,13 @@
 
 - **Unity LevelPlay** (Unity Technologies) — 广告中介：选择由哪个广告网络投放每条广告，并衡量广告效果。收集广告 ID、设备信息、广告互动以及 SDK 诊断信息。[Unity 隐私政策](https://unity.com/legal/privacy-policy)
 - **Google AdMob** — 投放并衡量广告。收集广告 ID、设备信息、广告互动（点击、展示、您看过哪些广告）以及 SDK 诊断信息。[Google 隐私政策](https://policies.google.com/privacy)
-- **Unity Ads** — 通过 Unity LevelPlay 或 AdMob 中介投放广告。收集广告 ID、设备信息、广告互动以及 SDK 诊断信息。[Unity 隐私政策](https://unity.com/legal/privacy-policy)
-- **Liftoff Monetize (Vungle)** — 通过 Unity LevelPlay 或 AdMob 中介投放广告。收集广告 ID、设备信息、广告互动以及 SDK 诊断信息。[Liftoff 隐私政策](https://liftoff.io/privacy-policy/)
-- **Pangle**（Bytedance Pte. Ltd.，新加坡）— 通过 Unity LevelPlay 或 AdMob 中介投放广告。收集广告 ID、IP 地址及据此推断的大致位置、设备信息、广告互动以及 SDK 诊断信息。[Pangle 隐私政策](https://www.pangleglobal.com/privacy/enduser-en)
+- **Unity Ads** — 通过 Unity LevelPlay 中介投放广告。收集广告 ID、设备信息、广告互动以及 SDK 诊断信息。[Unity 隐私政策](https://unity.com/legal/privacy-policy)
+- **Liftoff Monetize (Vungle)** — 通过 Unity LevelPlay 中介投放广告。收集广告 ID、设备信息、广告互动以及 SDK 诊断信息。[Liftoff 隐私政策](https://liftoff.io/privacy-policy/)
+- **Pangle**（Bytedance Pte. Ltd.，新加坡）— 通过 Unity LevelPlay 中介投放广告。收集广告 ID、IP 地址及据此推断的大致位置、设备信息、广告互动以及 SDK 诊断信息。[Pangle 隐私政策](https://www.pangleglobal.com/privacy/enduser-en)
 - **InMobi**（InMobi Technology Services Pte. Ltd.，新加坡）— 通过 Unity LevelPlay 中介投放广告。收集广告 ID、IP 地址及据此推断的大致位置、设备信息、广告互动以及 SDK 诊断信息。[InMobi 隐私政策](https://advertising.inmobi.com/privacy-policy)
 - **BIGO Ads**（Empathy Technology Pte. Ltd.，新加坡）— 通过 Unity LevelPlay 中介投放广告。收集广告 ID、IP 地址及据此推断的大致位置、设备信息、广告互动以及 SDK 诊断信息。[BIGO Ads 隐私政策](https://www.bigossp.com/agreement/privacyPolicy)
 - **Yandex Ads**（Yandex Europe AG，瑞士）— 通过 Unity LevelPlay 中介投放广告。收集广告 ID、IP 地址、设备信息（包括移动运营商）、广告互动以及 SDK 诊断信息（包括其自身 SDK 的崩溃报告，Yandex AppMetrica）。[Yandex Ads 隐私政策](https://yandex.com/legal/international_ads_privacy_policy/en/)
+- **Google User Messaging Platform**（Google） — 显示同意表单并保存您的选择。处理设备信息、IP 地址以及您作出的选择。[Google 隐私政策](https://policies.google.com/privacy)
 - **RevenueCat** — 处理订阅购买，保存您的购买记录，并分配匿名的应用用户 ID。在 iOS 上，它还会接收 Apple 的广告归因信息（本应用是否通过 Apple Ads 广告系列安装，以及来自哪个广告系列和关键词），以便我们衡量自己的广告效果。[RevenueCat 隐私政策](https://www.revenuecat.com/privacy)
 - **Firebase（Google）**：
   - *Crashlytics* — 崩溃和错误报告：堆栈跟踪、操作系统版本、设备型号、安装 ID。
@@ -34,6 +35,8 @@
   - *Remote Config* — 从 Google 服务器获取应用配置。
 
   [Google 隐私政策](https://policies.google.com/privacy)
+
+本应用启动时会向 **App Store**（Apple）或 **Google Play**（Google）查询本应用的最新版本，以便在有更新时通知您。与任何互联网请求一样，应用商店会收到您的 IP 地址和基本设备信息；本应用不会随该请求发送任何标识符。[Apple 隐私政策](https://www.apple.com/legal/privacy/) · [Google 隐私政策](https://policies.google.com/privacy)
 
 广告网络对其收集的数据作为独立控制者行事，或在其条款有此规定时作为与我们共同的控制者行事（例如 Pangle 根据 GDPR 第 26 条对某些处理活动）。其处理的详细信息见上方链接的隐私政策。
 
@@ -55,6 +58,7 @@
 | 崩溃报告和应用配置 | 我们保持本应用稳定、正常运行的正当利益（第 6(1)(f) 条） |
 | 使用情况分析 | 我们了解和改进本应用的正当利益（第 6(1)(f) 条） |
 | 衡量我们自己的广告系列（Apple Ads 归因） | 我们了解哪些广告为本应用带来用户的正当利益（第 6(1)(f) 条） |
+| 通知您有更新 | 我们让本应用保持最新的正当利益（第 6(1)(f) 条） |
 | 回复您的消息 | 我们回复您的正当利益（第 6(1)(f) 条） |
 | 主播模式（读取您的 YouTube 直播聊天） | 履行与您的合同——您开启的功能（第 6(1)(b) 条）；对于其消息被显示的观众，为我们提供该功能的正当利益（第 6(1)(f) 条） |
 
@@ -62,11 +66,13 @@
 
 在欧洲经济区、英国和瑞士，本应用会在展示个性化广告之前通过 Google 的同意表单征求您的同意。您可以随时在本应用的 **设置 → 广告隐私选项** 中更改或撤回同意。撤回同意不影响撤回前已进行的处理。
 
+在美国部分州，您可以通过同一设置拒绝出于广告目的出售或共享您的个人数据。
+
 在 iOS 上，个性化广告还需要您通过 App Tracking Transparency 授予许可，您可以在 iOS 的"设置"应用中更改。
 
 ## 跨境传输
 
-上述部分服务在欧洲经济区以外处理数据，特别是在美国（Google、Unity、Liftoff、RevenueCat）以及新加坡和美国（Pangle、BIGO Ads）、新加坡（InMobi），以及瑞士和俄罗斯（Yandex），其集团公司和服务提供商可能从其他国家访问数据。如接收方已获认证，此类传输依据欧美数据隐私框架（EU–US Data Privacy Framework）进行，否则依据欧盟委员会的标准合同条款进行。
+上述部分服务在欧洲经济区以外处理数据，特别是在美国（Google、Apple、Unity、Liftoff、RevenueCat）以及新加坡和美国（Pangle、BIGO Ads）、新加坡（InMobi），以及瑞士和俄罗斯（Yandex），其集团公司和服务提供商可能从其他国家访问数据。如接收方已获认证，此类传输依据欧美数据隐私框架（EU–US Data Privacy Framework）进行，否则依据欧盟委员会的标准合同条款进行。
 
 ## 保存期限
 

@@ -1,6 +1,6 @@
 # Datenschutzrichtlinie
 
-*17. Dezember 2026*
+*Zuletzt aktualisiert: 22. Dezember 2026*
 
 Diese Datenschutzrichtlinie erläutert, wie personenbezogene Daten verarbeitet werden, wenn Sie die mobile App Flag Battle („die App") nutzen.
 
@@ -8,7 +8,7 @@ Diese Datenschutzrichtlinie erläutert, wie personenbezogene Daten verarbeitet w
 
 Verantwortlicher für die Verarbeitung Ihrer personenbezogenen Daten ist:
 
-**AlexJKL Oy** (Finnland)
+**AlexJKL Oy** (Finnland)  
 E-Mail: [support@alexjkl.fi](mailto:support@alexjkl.fi)
 
 ## Auf Ihrem Gerät gespeicherte Daten
@@ -21,12 +21,13 @@ Die App verwendet die folgenden Dienste, die Daten wie Gerätekennungen (Werbe-I
 
 - **Unity LevelPlay** (Unity Technologies) — Werbe-Mediation: wählt aus, welches Werbenetzwerk die jeweilige Anzeige ausliefert, und misst Werbung. Erfasst Werbe-ID, Geräteinformationen, Werbeinteraktionen und SDK-Diagnosedaten. [Unity Datenschutzerklärung](https://unity.com/legal/privacy-policy)
 - **Google AdMob** — liefert und misst Werbung. Erfasst Werbe-ID, Geräteinformationen, Werbeinteraktionen (Klicks, Impressionen, welche Anzeigen Sie gesehen haben) und SDK-Diagnosedaten. [Datenschutzerklärung von Google](https://policies.google.com/privacy)
-- **Unity Ads** — liefert Werbung über die Mediation von Unity LevelPlay oder AdMob. Erfasst Werbe-ID, Geräteinformationen, Werbeinteraktionen und SDK-Diagnosedaten. [Unity Datenschutzerklärung](https://unity.com/legal/privacy-policy)
-- **Liftoff Monetize (Vungle)** — liefert Werbung über die Mediation von Unity LevelPlay oder AdMob. Erfasst Werbe-ID, Geräteinformationen, Werbeinteraktionen und SDK-Diagnosedaten. [Liftoff Datenschutzerklärung](https://liftoff.io/privacy-policy/)
-- **Pangle** (Bytedance Pte. Ltd., Singapur) — liefert Werbung über die Mediation von Unity LevelPlay oder AdMob. Erfasst Werbe-ID, IP-Adresse und den daraus abgeleiteten ungefähren Standort, Geräteinformationen, Werbeinteraktionen und SDK-Diagnosedaten. [Pangle Datenschutzerklärung](https://www.pangleglobal.com/privacy/enduser-en)
+- **Unity Ads** — liefert Werbung über die Mediation von Unity LevelPlay. Erfasst Werbe-ID, Geräteinformationen, Werbeinteraktionen und SDK-Diagnosedaten. [Unity Datenschutzerklärung](https://unity.com/legal/privacy-policy)
+- **Liftoff Monetize (Vungle)** — liefert Werbung über die Mediation von Unity LevelPlay. Erfasst Werbe-ID, Geräteinformationen, Werbeinteraktionen und SDK-Diagnosedaten. [Liftoff Datenschutzerklärung](https://liftoff.io/privacy-policy/)
+- **Pangle** (Bytedance Pte. Ltd., Singapur) — liefert Werbung über die Mediation von Unity LevelPlay. Erfasst Werbe-ID, IP-Adresse und den daraus abgeleiteten ungefähren Standort, Geräteinformationen, Werbeinteraktionen und SDK-Diagnosedaten. [Pangle Datenschutzerklärung](https://www.pangleglobal.com/privacy/enduser-en)
 - **InMobi** (InMobi Technology Services Pte. Ltd., Singapur) — liefert Werbung über die Mediation von Unity LevelPlay. Erfasst Werbe-ID, IP-Adresse und den daraus abgeleiteten ungefähren Standort, Geräteinformationen, Werbeinteraktionen und SDK-Diagnosedaten. [InMobi Datenschutzerklärung](https://advertising.inmobi.com/privacy-policy)
 - **BIGO Ads** (Empathy Technology Pte. Ltd., Singapur) — liefert Werbung über die Mediation von Unity LevelPlay. Erfasst Werbe-ID, IP-Adresse und den daraus abgeleiteten ungefähren Standort, Geräteinformationen, Werbeinteraktionen und SDK-Diagnosedaten. [BIGO Ads Datenschutzerklärung](https://www.bigossp.com/agreement/privacyPolicy)
 - **Yandex Ads** (Yandex Europe AG, Schweiz) — liefert Werbung über die Mediation von Unity LevelPlay. Erfasst Werbe-ID, IP-Adresse, Geräteinformationen (einschließlich Mobilfunkanbieter), Werbeinteraktionen und SDK-Diagnosedaten, einschließlich Absturzberichten zum eigenen SDK (Yandex AppMetrica). [Yandex Ads Datenschutzerklärung](https://yandex.com/legal/international_ads_privacy_policy/en/)
+- **Google User Messaging Platform** (Google) — zeigt das Einwilligungsformular an und speichert Ihre Auswahl. Verarbeitet Geräteinformationen, IP-Adresse und Ihre Auswahl. [Datenschutzerklärung von Google](https://policies.google.com/privacy)
 - **RevenueCat** — wickelt Abonnementkäufe ab, speichert Ihren Kaufverlauf und vergibt eine anonyme App-Nutzer-ID. Unter iOS erhält es außerdem Apples Werbezuordnung (ob die App über eine Apple-Ads-Kampagne installiert wurde und über welche Kampagne und welches Suchwort), damit wir unsere eigene Werbung messen können. [RevenueCat Datenschutzerklärung](https://www.revenuecat.com/privacy)
 - **Firebase (Google)**:
   - *Crashlytics* — Absturz- und Fehlerberichte: Stacktraces, Betriebssystemversion, Gerätemodell, Installations-ID.
@@ -34,6 +35,8 @@ Die App verwendet die folgenden Dienste, die Daten wie Gerätekennungen (Werbe-I
   - *Remote Config* — ruft die App-Konfiguration von den Servern von Google ab.
 
   [Datenschutzerklärung von Google](https://policies.google.com/privacy)
+
+Beim Start fragt die App im **App Store** (Apple) bzw. bei **Google Play** (Google) ab, welche Version der App aktuell ist, um Sie über verfügbare Updates zu informieren. Wie bei jeder Anfrage über das Internet erhält der Store dabei Ihre IP-Adresse und grundlegende Geräteinformationen; die App sendet dabei keine Kennungen. [Datenschutzrichtlinie von Apple](https://www.apple.com/legal/privacy/) · [Datenschutzerklärung von Google](https://policies.google.com/privacy)
 
 Werbenetzwerke handeln als eigenständige Verantwortliche für die von ihnen erhobenen Daten oder, soweit ihre Bedingungen dies vorsehen, als gemeinsam mit uns Verantwortliche (zum Beispiel Pangle für bestimmte Verarbeitungen gemäß Art. 26 DSGVO). Ihre Datenverarbeitung ist in den oben verlinkten Datenschutzerklärungen ausführlich beschrieben.
 
@@ -55,6 +58,7 @@ Mit der Nutzung des Streamer-Modus erklären Sie sich mit den [Nutzungsbedingung
 | Absturzberichte und App-Konfiguration | Unser berechtigtes Interesse an einer stabilen und funktionsfähigen App (Art. 6 Abs. 1 lit. f) |
 | Nutzungsanalyse | Unser berechtigtes Interesse, die App zu verstehen und zu verbessern (Art. 6 Abs. 1 lit. f) |
 | Messung unserer eigenen Werbekampagnen (Apple-Ads-Zuordnung) | Unser berechtigtes Interesse, zu erfahren, welche unserer Anzeigen Nutzer zur App bringen (Art. 6 Abs. 1 lit. f) |
+| Hinweis auf Updates | Unser berechtigtes Interesse, die App aktuell zu halten (Art. 6 Abs. 1 lit. f) |
 | Beantwortung Ihrer Nachrichten | Unser berechtigtes Interesse, Ihnen zu antworten (Art. 6 Abs. 1 lit. f) |
 | Streamer-Modus (Lesen des Chats Ihres YouTube-Streams) | Vertragserfüllung — die Funktion, die Sie einschalten (Art. 6 Abs. 1 lit. b); für Zuschauer, deren Nachrichten angezeigt werden, unser berechtigtes Interesse an dieser Funktion (Art. 6 Abs. 1 lit. f) |
 
@@ -62,11 +66,13 @@ Mit der Nutzung des Streamer-Modus erklären Sie sich mit den [Nutzungsbedingung
 
 Im Europäischen Wirtschaftsraum, im Vereinigten Königreich und in der Schweiz fragt die App über das Einwilligungsformular von Google nach Ihrer Einwilligung, bevor personalisierte Werbung angezeigt wird. Sie können Ihre Einwilligung jederzeit in der App unter **Einstellungen → Datenschutzoptionen für Werbung** ändern oder widerrufen. Der Widerruf berührt nicht die Rechtmäßigkeit der bis dahin erfolgten Verarbeitung.
 
+In einigen US-Bundesstaaten können Sie über dieselbe Einstellung dem Verkauf oder der Weitergabe Ihrer personenbezogenen Daten zu Werbezwecken widersprechen.
+
 Unter iOS erfordert personalisierte Werbung zusätzlich Ihre Erlaubnis über App Tracking Transparency, die Sie in der iOS-App „Einstellungen" ändern können.
 
 ## Übermittlung in Drittländer
 
-Einige der oben genannten Dienste verarbeiten Daten außerhalb des Europäischen Wirtschaftsraums, insbesondere in den USA (Google, Unity, Liftoff, RevenueCat) sowie in Singapur und den USA (Pangle, BIGO Ads), in Singapur (InMobi) sowie in der Schweiz und Russland (Yandex); ihre Konzerngesellschaften und Dienstleister können aus weiteren Ländern auf Daten zugreifen. Solche Übermittlungen stützen sich auf das EU-US Data Privacy Framework, sofern der Empfänger danach zertifiziert ist, oder auf die Standardvertragsklauseln der Europäischen Kommission.
+Einige der oben genannten Dienste verarbeiten Daten außerhalb des Europäischen Wirtschaftsraums, insbesondere in den USA (Google, Apple, Unity, Liftoff, RevenueCat) sowie in Singapur und den USA (Pangle, BIGO Ads), in Singapur (InMobi) sowie in der Schweiz und Russland (Yandex); ihre Konzerngesellschaften und Dienstleister können aus weiteren Ländern auf Daten zugreifen. Solche Übermittlungen stützen sich auf das EU-US Data Privacy Framework, sofern der Empfänger danach zertifiziert ist, oder auf die Standardvertragsklauseln der Europäischen Kommission.
 
 ## Speicherdauer
 

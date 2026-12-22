@@ -1,6 +1,6 @@
 # Zásady ochrany osobných údajov
 
-*17. decembra 2026*
+*Posledná aktualizácia: 22. decembra 2026*
 
 Tieto Zásady ochrany osobných údajov vysvetľujú, ako sa spracúvajú osobné údaje pri používaní mobilnej aplikácie Flag Battle („Aplikácia").
 
@@ -8,7 +8,7 @@ Tieto Zásady ochrany osobných údajov vysvetľujú, ako sa spracúvajú osobn�
 
 Prevádzkovateľom zodpovedným za spracúvanie vašich osobných údajov je:
 
-**AlexJKL Oy** (Fínsko)
+**AlexJKL Oy** (Fínsko)  
 E-mail: [support@alexjkl.fi](mailto:support@alexjkl.fi)
 
 ## Údaje uložené vo vašom zariadení
@@ -21,12 +21,13 @@ Aplikácia využíva nasledujúce služby, ktoré spracúvajú údaje, ako sú i
 
 - **Unity LevelPlay** (Unity Technologies) — mediácia reklám: vyberá, ktorá reklamná sieť zobrazí danú reklamu, a meria reklamy. Zbiera reklamný identifikátor, informácie o zariadení, interakcie s reklamami a diagnostiku SDK. [Zásady ochrany osobných údajov Unity](https://unity.com/legal/privacy-policy)
 - **Google AdMob** — zobrazuje a meria reklamy. Zbiera reklamný identifikátor, informácie o zariadení, interakcie s reklamami (kliknutia, zobrazenia, ktoré reklamy ste videli) a diagnostiku SDK. [Zásady ochrany osobných údajov Google](https://policies.google.com/privacy)
-- **Unity Ads** — zobrazuje reklamy prostredníctvom mediácie Unity LevelPlay alebo AdMob. Zbiera reklamný identifikátor, informácie o zariadení, interakcie s reklamami a diagnostiku SDK. [Zásady ochrany osobných údajov Unity](https://unity.com/legal/privacy-policy)
-- **Liftoff Monetize (Vungle)** — zobrazuje reklamy prostredníctvom mediácie Unity LevelPlay alebo AdMob. Zbiera reklamný identifikátor, informácie o zariadení, interakcie s reklamami a diagnostiku SDK. [Zásady ochrany osobných údajov Liftoff](https://liftoff.io/privacy-policy/)
-- **Pangle** (Bytedance Pte. Ltd., Singapur) — zobrazuje reklamy prostredníctvom mediácie Unity LevelPlay alebo AdMob. Zbiera reklamný identifikátor, IP adresu a z nej odvodenú približnú polohu, informácie o zariadení, interakcie s reklamami a diagnostiku SDK. [Zásady ochrany osobných údajov Pangle](https://www.pangleglobal.com/privacy/enduser-en)
+- **Unity Ads** — zobrazuje reklamy prostredníctvom mediácie Unity LevelPlay. Zbiera reklamný identifikátor, informácie o zariadení, interakcie s reklamami a diagnostiku SDK. [Zásady ochrany osobných údajov Unity](https://unity.com/legal/privacy-policy)
+- **Liftoff Monetize (Vungle)** — zobrazuje reklamy prostredníctvom mediácie Unity LevelPlay. Zbiera reklamný identifikátor, informácie o zariadení, interakcie s reklamami a diagnostiku SDK. [Zásady ochrany osobných údajov Liftoff](https://liftoff.io/privacy-policy/)
+- **Pangle** (Bytedance Pte. Ltd., Singapur) — zobrazuje reklamy prostredníctvom mediácie Unity LevelPlay. Zbiera reklamný identifikátor, IP adresu a z nej odvodenú približnú polohu, informácie o zariadení, interakcie s reklamami a diagnostiku SDK. [Zásady ochrany osobných údajov Pangle](https://www.pangleglobal.com/privacy/enduser-en)
 - **InMobi** (InMobi Technology Services Pte. Ltd., Singapur) — zobrazuje reklamy prostredníctvom mediácie Unity LevelPlay. Zbiera reklamný identifikátor, IP adresu a z nej odvodenú približnú polohu, informácie o zariadení, interakcie s reklamami a diagnostiku SDK. [Zásady ochrany osobných údajov InMobi](https://advertising.inmobi.com/privacy-policy)
 - **BIGO Ads** (Empathy Technology Pte. Ltd., Singapur) — zobrazuje reklamy prostredníctvom mediácie Unity LevelPlay. Zbiera reklamný identifikátor, IP adresu a z nej odvodenú približnú polohu, informácie o zariadení, interakcie s reklamami a diagnostiku SDK. [Zásady ochrany osobných údajov BIGO Ads](https://www.bigossp.com/agreement/privacyPolicy)
 - **Yandex Ads** (Yandex Europe AG, Švajčiarsko) — zobrazuje reklamy prostredníctvom mediácie Unity LevelPlay. Zbiera reklamný identifikátor, IP adresu, informácie o zariadení (vrátane mobilného operátora), interakcie s reklamami a diagnostiku SDK vrátane hlásení o zlyhaniach vlastného SDK (Yandex AppMetrica). [Zásady ochrany osobných údajov Yandex Ads](https://yandex.com/legal/international_ads_privacy_policy/en/)
+- **Google User Messaging Platform** (Google) — zobrazuje formulár súhlasu a ukladá vaše voľby. Spracúva informácie o zariadení, IP adresu a voľby, ktoré urobíte. [Zásady ochrany osobných údajov Google](https://policies.google.com/privacy)
 - **RevenueCat** — spracúva nákupy predplatného, uchováva históriu vašich nákupov a prideľuje anonymný identifikátor používateľa aplikácie. V systéme iOS dostáva aj reklamnú atribúciu od spoločnosti Apple (či bola Aplikácia nainštalovaná z kampane Apple Ads a z ktorej kampane a kľúčového slova), aby sme mohli merať našu vlastnú reklamu. [Zásady ochrany osobných údajov RevenueCat](https://www.revenuecat.com/privacy)
 - **Firebase (Google)**:
   - *Crashlytics* — správy o pádoch a chybách: výpisy zásobníka, verzia operačného systému, model zariadenia, identifikátor inštalácie.
@@ -34,6 +35,8 @@ Aplikácia využíva nasledujúce služby, ktoré spracúvajú údaje, ako sú i
   - *Remote Config* — načítava konfiguráciu aplikácie zo serverov Google.
 
   [Zásady ochrany osobných údajov Google](https://policies.google.com/privacy)
+
+Pri spustení sa Aplikácia pýta obchodu **App Store** (Apple) alebo **Google Play** (Google), ktorá verzia Aplikácie je aktuálna, aby vás informovala o dostupnej aktualizácii. Ako pri každej požiadavke cez internet, obchod pritom dostane vašu IP adresu a základné informácie o zariadení; Aplikácia s touto požiadavkou neposiela žiadne identifikátory. [Zásady ochrany osobných údajov Apple](https://www.apple.com/legal/privacy/) · [Zásady ochrany osobných údajov Google](https://policies.google.com/privacy)
 
 Reklamné siete vystupujú ako samostatní prevádzkovatelia údajov, ktoré zbierajú, alebo, ak to stanovujú ich podmienky, ako spoloční prevádzkovatelia s nami (napríklad Pangle pri niektorých spracovateľských operáciách podľa článku 26 GDPR). Ich zásady ochrany osobných údajov, na ktoré odkazujeme vyššie, opisujú toto spracúvanie podrobne.
 
@@ -55,6 +58,7 @@ Používaním režimu streamera súhlasíte so [Zmluvnými podmienkami YouTube](
 | Hlásenie pádov a konfigurácia aplikácie | Náš oprávnený záujem na stabilnej a správne fungujúcej Aplikácii (čl. 6 ods. 1 písm. f)) |
 | Analýza používania | Náš oprávnený záujem porozumieť Aplikácii a zlepšovať ju (čl. 6 ods. 1 písm. f)) |
 | Meranie našich vlastných reklamných kampaní (atribúcia Apple Ads) | Náš oprávnený záujem vedieť, ktoré naše reklamy privádzajú používateľov do Aplikácie (čl. 6 ods. 1 písm. f)) |
+| Informovanie o aktualizáciách | Náš oprávnený záujem udržiavať Aplikáciu aktuálnu (čl. 6 ods. 1 písm. f)) |
 | Odpovede na vaše správy | Náš oprávnený záujem odpovedať vám (čl. 6 ods. 1 písm. f)) |
 | Režim streamera (čítanie chatu vášho prenosu na YouTube) | Plnenie zmluvy s vami — funkcia, ktorú zapnete (čl. 6 ods. 1 písm. b)); pri divákoch, ktorých správy sa zobrazujú, náš oprávnený záujem na poskytovaní tejto funkcie (čl. 6 ods. 1 písm. f)) |
 
@@ -62,11 +66,13 @@ Používaním režimu streamera súhlasíte so [Zmluvnými podmienkami YouTube](
 
 V Európskom hospodárskom priestore, Spojenom kráľovstve a Švajčiarsku Aplikácia žiada o váš súhlas prostredníctvom formulára Google pred zobrazením personalizovaných reklám. Súhlas môžete kedykoľvek zmeniť alebo odvolať v Aplikácii v časti **Nastavenia → Nastavenia reklám a súhlasu**. Odvolanie súhlasu nemá vplyv na spracúvanie vykonané pred jeho odvolaním.
 
+V niektorých štátoch USA môžete v tom istom nastavení odmietnuť predaj alebo zdieľanie svojich osobných údajov na reklamné účely.
+
 V systéme iOS si personalizované reklamy vyžadujú aj vaše povolenie prostredníctvom App Tracking Transparency, ktoré môžete zmeniť v aplikácii Nastavenia systému iOS.
 
 ## Prenosy do tretích krajín
 
-Niektoré z uvedených služieb spracúvajú údaje mimo Európskeho hospodárskeho priestoru, najmä v Spojených štátoch (Google, Unity, Liftoff, RevenueCat) a v Singapure a Spojených štátoch (Pangle, BIGO Ads), v Singapure (InMobi) a vo Švajčiarsku a Rusku (Yandex), a spoločnosti z ich skupín a ich poskytovatelia služieb môžu k údajom pristupovať z iných krajín. Takéto prenosy sa zakladajú na Rámci ochrany osobných údajov medzi EÚ a USA (EU–US Data Privacy Framework), ak je príjemca certifikovaný, alebo na štandardných zmluvných doložkách Európskej komisie.
+Niektoré z uvedených služieb spracúvajú údaje mimo Európskeho hospodárskeho priestoru, najmä v Spojených štátoch (Google, Apple, Unity, Liftoff, RevenueCat) a v Singapure a Spojených štátoch (Pangle, BIGO Ads), v Singapure (InMobi) a vo Švajčiarsku a Rusku (Yandex), a spoločnosti z ich skupín a ich poskytovatelia služieb môžu k údajom pristupovať z iných krajín. Takéto prenosy sa zakladajú na Rámci ochrany osobných údajov medzi EÚ a USA (EU–US Data Privacy Framework), ak je príjemca certifikovaný, alebo na štandardných zmluvných doložkách Európskej komisie.
 
 ## Doba uchovávania
 

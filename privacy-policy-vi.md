@@ -1,6 +1,6 @@
 # Chính Sách Quyền Riêng Tư
 
-*Ngày 17 tháng 12 năm 2026*
+*Cập nhật lần cuối: 22 tháng 12, 2026*
 
 Chính sách quyền riêng tư này giải thích cách dữ liệu cá nhân được xử lý khi bạn sử dụng ứng dụng di động Flag Battle ("Ứng dụng").
 
@@ -8,7 +8,7 @@ Chính sách quyền riêng tư này giải thích cách dữ liệu cá nhân �
 
 Bên kiểm soát chịu trách nhiệm xử lý dữ liệu cá nhân của bạn là:
 
-**AlexJKL Oy** (Phần Lan)
+**AlexJKL Oy** (Phần Lan)  
 Email: [support@alexjkl.fi](mailto:support@alexjkl.fi)
 
 ## Dữ liệu lưu trên thiết bị của bạn
@@ -21,12 +21,13 @@ Email: [support@alexjkl.fi](mailto:support@alexjkl.fi)
 
 - **Unity LevelPlay** (Unity Technologies) — dàn xếp quảng cáo: chọn mạng quảng cáo hiển thị từng quảng cáo và đo lường quảng cáo. Thu thập ID quảng cáo, thông tin thiết bị, tương tác quảng cáo và dữ liệu chẩn đoán SDK. [Chính Sách Quyền Riêng Tư của Unity](https://unity.com/legal/privacy-policy)
 - **Google AdMob** — hiển thị và đo lường quảng cáo. Thu thập ID quảng cáo, thông tin thiết bị, tương tác quảng cáo (lượt nhấp, lượt hiển thị, quảng cáo bạn đã xem) và dữ liệu chẩn đoán SDK. [Chính sách quyền riêng tư của Google](https://policies.google.com/privacy)
-- **Unity Ads** — hiển thị quảng cáo thông qua dàn xếp Unity LevelPlay hoặc AdMob. Thu thập ID quảng cáo, thông tin thiết bị, tương tác quảng cáo và dữ liệu chẩn đoán SDK. [Chính Sách Quyền Riêng Tư của Unity](https://unity.com/legal/privacy-policy)
-- **Liftoff Monetize (Vungle)** — hiển thị quảng cáo thông qua dàn xếp Unity LevelPlay hoặc AdMob. Thu thập ID quảng cáo, thông tin thiết bị, tương tác quảng cáo và dữ liệu chẩn đoán SDK. [Chính Sách Quyền Riêng Tư của Liftoff](https://liftoff.io/privacy-policy/)
-- **Pangle** (Bytedance Pte. Ltd., Singapore) — hiển thị quảng cáo thông qua dàn xếp Unity LevelPlay hoặc AdMob. Thu thập ID quảng cáo, địa chỉ IP và vị trí gần đúng suy ra từ đó, thông tin thiết bị, tương tác quảng cáo và dữ liệu chẩn đoán SDK. [Chính Sách Quyền Riêng Tư của Pangle](https://www.pangleglobal.com/privacy/enduser-en)
+- **Unity Ads** — hiển thị quảng cáo thông qua dàn xếp Unity LevelPlay. Thu thập ID quảng cáo, thông tin thiết bị, tương tác quảng cáo và dữ liệu chẩn đoán SDK. [Chính Sách Quyền Riêng Tư của Unity](https://unity.com/legal/privacy-policy)
+- **Liftoff Monetize (Vungle)** — hiển thị quảng cáo thông qua dàn xếp Unity LevelPlay. Thu thập ID quảng cáo, thông tin thiết bị, tương tác quảng cáo và dữ liệu chẩn đoán SDK. [Chính Sách Quyền Riêng Tư của Liftoff](https://liftoff.io/privacy-policy/)
+- **Pangle** (Bytedance Pte. Ltd., Singapore) — hiển thị quảng cáo thông qua dàn xếp Unity LevelPlay. Thu thập ID quảng cáo, địa chỉ IP và vị trí gần đúng suy ra từ đó, thông tin thiết bị, tương tác quảng cáo và dữ liệu chẩn đoán SDK. [Chính Sách Quyền Riêng Tư của Pangle](https://www.pangleglobal.com/privacy/enduser-en)
 - **InMobi** (InMobi Technology Services Pte. Ltd., Singapore) — hiển thị quảng cáo thông qua dàn xếp Unity LevelPlay. Thu thập ID quảng cáo, địa chỉ IP và vị trí gần đúng suy ra từ đó, thông tin thiết bị, tương tác quảng cáo và dữ liệu chẩn đoán SDK. [Chính Sách Quyền Riêng Tư của InMobi](https://advertising.inmobi.com/privacy-policy)
 - **BIGO Ads** (Empathy Technology Pte. Ltd., Singapore) — hiển thị quảng cáo thông qua dàn xếp Unity LevelPlay. Thu thập ID quảng cáo, địa chỉ IP và vị trí gần đúng suy ra từ đó, thông tin thiết bị, tương tác quảng cáo và dữ liệu chẩn đoán SDK. [Chính Sách Quyền Riêng Tư của BIGO Ads](https://www.bigossp.com/agreement/privacyPolicy)
 - **Yandex Ads** (Yandex Europe AG, Thụy Sĩ) — hiển thị quảng cáo thông qua dàn xếp Unity LevelPlay. Thu thập ID quảng cáo, địa chỉ IP, thông tin thiết bị (bao gồm nhà mạng di động), tương tác quảng cáo và dữ liệu chẩn đoán SDK, bao gồm báo cáo sự cố của chính SDK đó (Yandex AppMetrica). [Chính Sách Quyền Riêng Tư của Yandex Ads](https://yandex.com/legal/international_ads_privacy_policy/en/)
+- **Google User Messaging Platform** (Google) — hiển thị biểu mẫu đồng ý và lưu các lựa chọn của bạn. Xử lý thông tin thiết bị, địa chỉ IP và các lựa chọn của bạn. [Chính sách quyền riêng tư của Google](https://policies.google.com/privacy)
 - **RevenueCat** — xử lý giao dịch mua gói đăng ký, lưu lịch sử mua hàng của bạn và gán một ID người dùng ứng dụng ẩn danh. Trên iOS, RevenueCat cũng nhận dữ liệu phân bổ quảng cáo của Apple (Ứng dụng có được cài đặt từ chiến dịch Apple Ads hay không, và từ chiến dịch, từ khóa nào) để chúng tôi có thể đo lường quảng cáo của chính mình. [Chính sách quyền riêng tư của RevenueCat](https://www.revenuecat.com/privacy)
 - **Firebase (Google)**:
   - *Crashlytics* — báo cáo sự cố và lỗi: dấu vết ngăn xếp, phiên bản hệ điều hành, kiểu thiết bị, ID cài đặt.
@@ -34,6 +35,8 @@ Email: [support@alexjkl.fi](mailto:support@alexjkl.fi)
   - *Remote Config* — lấy cấu hình ứng dụng từ máy chủ của Google.
 
   [Chính sách quyền riêng tư của Google](https://policies.google.com/privacy)
+
+Khi khởi động, Ứng dụng hỏi **App Store** (Apple) hoặc **Google Play** (Google) xem phiên bản nào của Ứng dụng là mới nhất để báo cho bạn khi có bản cập nhật. Như với mọi yêu cầu qua internet, cửa hàng nhận được địa chỉ IP và thông tin cơ bản về thiết bị của bạn; Ứng dụng không gửi kèm mã định danh nào. [Chính sách quyền riêng tư của Apple](https://www.apple.com/legal/privacy/) · [Chính sách quyền riêng tư của Google](https://policies.google.com/privacy)
 
 Các mạng quảng cáo đóng vai trò là bên kiểm soát độc lập đối với dữ liệu họ thu thập hoặc, khi điều khoản của họ quy định, là bên đồng kiểm soát cùng chúng tôi (ví dụ: Pangle đối với một số hoạt động xử lý theo Điều 26 GDPR). Chính sách quyền riêng tư của họ, được liên kết ở trên, mô tả chi tiết việc xử lý này.
 
@@ -55,6 +58,7 @@ Khi sử dụng chế độ streamer, bạn đồng ý chịu ràng buộc bởi
 | Báo cáo sự cố và cấu hình ứng dụng | Lợi ích hợp pháp của chúng tôi trong việc giữ cho Ứng dụng ổn định và hoạt động đúng (Điều 6(1)(f)) |
 | Phân tích việc sử dụng | Lợi ích hợp pháp của chúng tôi trong việc hiểu và cải thiện Ứng dụng (Điều 6(1)(f)) |
 | Đo lường các chiến dịch quảng cáo của chính chúng tôi (phân bổ Apple Ads) | Lợi ích hợp pháp của chúng tôi trong việc biết quảng cáo nào mang người dùng đến với Ứng dụng (Điều 6(1)(f)) |
+| Thông báo về bản cập nhật | Lợi ích hợp pháp của chúng tôi trong việc giữ cho Ứng dụng luôn được cập nhật (Điều 6(1)(f)) |
 | Trả lời tin nhắn của bạn | Lợi ích hợp pháp của chúng tôi trong việc phản hồi bạn (Điều 6(1)(f)) |
 | Chế độ streamer (đọc trò chuyện của buổi phát YouTube của bạn) | Thực hiện hợp đồng với bạn — tính năng bạn bật (Điều 6(1)(b)); đối với người xem có tin nhắn được hiển thị, lợi ích hợp pháp của chúng tôi trong việc cung cấp tính năng đó (Điều 6(1)(f)) |
 
@@ -62,11 +66,13 @@ Khi sử dụng chế độ streamer, bạn đồng ý chịu ràng buộc bởi
 
 Tại Khu vực Kinh tế châu Âu, Vương quốc Anh và Thụy Sĩ, Ứng dụng xin sự đồng ý của bạn thông qua biểu mẫu đồng ý của Google trước khi hiển thị quảng cáo được cá nhân hóa. Bạn có thể thay đổi hoặc rút lại sự đồng ý bất cứ lúc nào trong Ứng dụng tại **Cài đặt → Tùy chọn quyền riêng tư quảng cáo**. Việc rút lại sự đồng ý không ảnh hưởng đến việc xử lý đã thực hiện trước đó.
 
+Tại một số tiểu bang của Hoa Kỳ, bạn có thể dùng chính tùy chọn này để từ chối việc bán hoặc chia sẻ dữ liệu cá nhân của mình cho mục đích quảng cáo.
+
 Trên iOS, quảng cáo được cá nhân hóa cũng cần sự cho phép của bạn thông qua App Tracking Transparency, bạn có thể thay đổi trong ứng dụng Cài đặt của iOS.
 
 ## Chuyển dữ liệu quốc tế
 
-Một số dịch vụ nêu trên xử lý dữ liệu bên ngoài Khu vực Kinh tế châu Âu, cụ thể là tại Hoa Kỳ (Google, Unity, Liftoff, RevenueCat) và tại Singapore và Hoa Kỳ (Pangle, BIGO Ads), tại Singapore (InMobi), và tại Thụy Sĩ và Nga (Yandex); các công ty trong tập đoàn và nhà cung cấp dịch vụ của họ có thể truy cập dữ liệu từ các quốc gia khác. Việc chuyển dữ liệu này dựa trên Khung Quyền riêng tư Dữ liệu EU–Hoa Kỳ (EU–US Data Privacy Framework) nếu bên nhận được chứng nhận, hoặc dựa trên Điều khoản Hợp đồng Tiêu chuẩn của Ủy ban châu Âu.
+Một số dịch vụ nêu trên xử lý dữ liệu bên ngoài Khu vực Kinh tế châu Âu, cụ thể là tại Hoa Kỳ (Google, Apple, Unity, Liftoff, RevenueCat) và tại Singapore và Hoa Kỳ (Pangle, BIGO Ads), tại Singapore (InMobi), và tại Thụy Sĩ và Nga (Yandex); các công ty trong tập đoàn và nhà cung cấp dịch vụ của họ có thể truy cập dữ liệu từ các quốc gia khác. Việc chuyển dữ liệu này dựa trên Khung Quyền riêng tư Dữ liệu EU–Hoa Kỳ (EU–US Data Privacy Framework) nếu bên nhận được chứng nhận, hoặc dựa trên Điều khoản Hợp đồng Tiêu chuẩn của Ủy ban châu Âu.
 
 ## Thời gian lưu trữ
 

@@ -1,6 +1,6 @@
 # 개인정보 처리방침
 
-*2026년 12월 17일*
+*최종 업데이트: 2026년 12월 22일*
 
 본 개인정보 처리방침은 모바일 앱 Flag Battle(이하 "앱")를 사용할 때 개인정보가 어떻게 처리되는지 설명합니다.
 
@@ -8,7 +8,7 @@
 
 귀하의 개인정보 처리에 책임이 있는 관리자는 다음과 같습니다.
 
-**AlexJKL Oy** (핀란드)
+**AlexJKL Oy** (핀란드)  
 이메일: [support@alexjkl.fi](mailto:support@alexjkl.fi)
 
 ## 기기에 저장되는 데이터
@@ -21,12 +21,13 @@
 
 - **Unity LevelPlay** (Unity Technologies) — 광고 미디에이션: 각 광고를 게재할 광고 네트워크를 선택하고 광고를 측정합니다. 광고 ID, 기기 정보, 광고 상호작용 및 SDK 진단 정보를 수집합니다. [Unity 개인정보처리방침](https://unity.com/legal/privacy-policy)
 - **Google AdMob** — 광고를 게재하고 측정합니다. 광고 ID, 기기 정보, 광고 상호작용(클릭, 노출, 본 광고) 및 SDK 진단 정보를 수집합니다. [Google 개인정보처리방침](https://policies.google.com/privacy)
-- **Unity Ads** — Unity LevelPlay 또는 AdMob 미디에이션을 통해 광고를 게재합니다. 광고 ID, 기기 정보, 광고 상호작용 및 SDK 진단 정보를 수집합니다. [Unity 개인정보처리방침](https://unity.com/legal/privacy-policy)
-- **Liftoff Monetize (Vungle)** — Unity LevelPlay 또는 AdMob 미디에이션을 통해 광고를 게재합니다. 광고 ID, 기기 정보, 광고 상호작용 및 SDK 진단 정보를 수집합니다. [Liftoff 개인정보처리방침](https://liftoff.io/privacy-policy/)
-- **Pangle** (Bytedance Pte. Ltd., 싱가포르) — Unity LevelPlay 또는 AdMob 미디에이션을 통해 광고를 게재합니다. 광고 ID, IP 주소 및 이를 통해 추정한 대략적인 위치, 기기 정보, 광고 상호작용 및 SDK 진단 정보를 수집합니다. [Pangle 개인정보처리방침](https://www.pangleglobal.com/privacy/enduser-en)
+- **Unity Ads** — Unity LevelPlay 미디에이션을 통해 광고를 게재합니다. 광고 ID, 기기 정보, 광고 상호작용 및 SDK 진단 정보를 수집합니다. [Unity 개인정보처리방침](https://unity.com/legal/privacy-policy)
+- **Liftoff Monetize (Vungle)** — Unity LevelPlay 미디에이션을 통해 광고를 게재합니다. 광고 ID, 기기 정보, 광고 상호작용 및 SDK 진단 정보를 수집합니다. [Liftoff 개인정보처리방침](https://liftoff.io/privacy-policy/)
+- **Pangle** (Bytedance Pte. Ltd., 싱가포르) — Unity LevelPlay 미디에이션을 통해 광고를 게재합니다. 광고 ID, IP 주소 및 이를 통해 추정한 대략적인 위치, 기기 정보, 광고 상호작용 및 SDK 진단 정보를 수집합니다. [Pangle 개인정보처리방침](https://www.pangleglobal.com/privacy/enduser-en)
 - **InMobi** (InMobi Technology Services Pte. Ltd., 싱가포르) — Unity LevelPlay 미디에이션을 통해 광고를 게재합니다. 광고 ID, IP 주소 및 이를 통해 추정한 대략적인 위치, 기기 정보, 광고 상호작용 및 SDK 진단 정보를 수집합니다. [InMobi 개인정보처리방침](https://advertising.inmobi.com/privacy-policy)
 - **BIGO Ads** (Empathy Technology Pte. Ltd., 싱가포르) — Unity LevelPlay 미디에이션을 통해 광고를 게재합니다. 광고 ID, IP 주소 및 이를 통해 추정한 대략적인 위치, 기기 정보, 광고 상호작용 및 SDK 진단 정보를 수집합니다. [BIGO Ads 개인정보처리방침](https://www.bigossp.com/agreement/privacyPolicy)
 - **Yandex Ads** (Yandex Europe AG, 스위스) — Unity LevelPlay 미디에이션을 통해 광고를 게재합니다. 광고 ID, IP 주소, 기기 정보(이동통신사 포함), 광고 상호작용 및 SDK 진단 정보(자체 SDK의 비정상 종료 보고서 포함, Yandex AppMetrica)를 수집합니다. [Yandex Ads 개인정보처리방침](https://yandex.com/legal/international_ads_privacy_policy/en/)
+- **Google User Messaging Platform** (Google) — 동의 양식을 표시하고 귀하의 선택을 저장합니다. 기기 정보, IP 주소 및 귀하의 선택 내용을 처리합니다. [Google 개인정보처리방침](https://policies.google.com/privacy)
 - **RevenueCat** — 구독 구매를 처리하고 구매 내역을 저장하며 익명의 앱 사용자 ID를 부여합니다. iOS에서는 당사 자체 광고의 성과를 측정할 수 있도록 Apple의 광고 기여 정보(앱이 Apple Ads 캠페인을 통해 설치되었는지, 그리고 어떤 캠페인과 키워드를 통해서인지)도 받습니다. [RevenueCat 개인정보처리방침](https://www.revenuecat.com/privacy)
 - **Firebase (Google)**:
   - *Crashlytics* — 비정상 종료 및 오류 보고서: 스택 추적, OS 버전, 기기 모델, 설치 ID.
@@ -34,6 +35,8 @@
   - *Remote Config* — Google 서버에서 앱 구성을 가져옵니다.
 
   [Google 개인정보처리방침](https://policies.google.com/privacy)
+
+앱은 시작할 때 **App Store**(Apple) 또는 **Google Play**(Google)에 앱의 최신 버전을 조회하여 업데이트가 있으면 알려 드립니다. 인터넷을 통한 모든 요청과 마찬가지로 스토어는 귀하의 IP 주소와 기본적인 기기 정보를 받습니다. 앱은 이 요청에 식별자를 포함하지 않습니다. [Apple 개인정보처리방침](https://www.apple.com/legal/privacy/) · [Google 개인정보처리방침](https://policies.google.com/privacy)
 
 광고 네트워크는 자신이 수집하는 데이터에 대해 독립적인 관리자로, 또는 그 약관에서 정하는 경우 당사와의 공동 관리자로 행동합니다(예: 특정 처리에 대해 GDPR 제26조에 따른 Pangle). 각 사의 처리에 대한 자세한 내용은 위에 링크된 개인정보처리방침에 설명되어 있습니다.
 
@@ -55,6 +58,7 @@
 | 비정상 종료 보고 및 앱 구성 | 앱을 안정적이고 정상적으로 작동하도록 유지하려는 당사의 정당한 이익(제6조 제1항 (f)) |
 | 사용 분석 | 앱을 이해하고 개선하려는 당사의 정당한 이익(제6조 제1항 (f)) |
 | 당사 자체 광고 캠페인의 성과 측정(Apple Ads 기여 분석) | 어떤 광고가 앱으로 사용자를 유입시키는지 파악하려는 당사의 정당한 이익(제6조 제1항 (f)) |
+| 업데이트 안내 | 앱을 최신 상태로 유지하려는 당사의 정당한 이익(제6조 제1항 (f)) |
 | 문의에 대한 답변 | 귀하에게 답변하려는 당사의 정당한 이익(제6조 제1항 (f)) |
 | 스트리머 모드 (YouTube 방송 채팅 읽기) | 귀하와의 계약 이행 — 귀하가 켜는 기능 (제6조 제1항 (b)); 메시지가 표시되는 시청자의 경우, 해당 기능을 제공하는 당사의 정당한 이익 (제6조 제1항 (f)) |
 
@@ -62,11 +66,13 @@
 
 유럽경제지역, 영국 및 스위스에서는 맞춤형 광고를 표시하기 전에 앱이 Google 동의 양식을 통해 귀하의 동의를 요청합니다. 언제든지 앱의 **설정 → 광고 개인정보 옵션**에서 동의를 변경하거나 철회할 수 있습니다. 동의 철회는 철회 이전에 이루어진 처리에 영향을 미치지 않습니다.
 
+미국의 일부 주에서는 같은 설정에서 광고 목적의 개인정보 판매 또는 공유를 거부할 수 있습니다.
+
 iOS에서는 맞춤형 광고에 App Tracking Transparency를 통한 귀하의 허용도 필요하며, 이는 iOS 설정 앱에서 변경할 수 있습니다.
 
 ## 국외 이전
 
-위 서비스 중 일부는 유럽경제지역 밖, 특히 미국(Google, Unity, Liftoff, RevenueCat)과 싱가포르 및 미국(Pangle, BIGO Ads), 싱가포르(InMobi), 스위스 및 러시아(Yandex)에서 데이터를 처리하며, 각 사의 그룹사 및 서비스 제공업체가 다른 국가에서 데이터에 접근할 수 있습니다. 이러한 이전은 수령인이 인증을 받은 경우 EU–US Data Privacy Framework에, 그 밖의 경우 유럽연합 집행위원회의 표준계약조항에 근거합니다.
+위 서비스 중 일부는 유럽경제지역 밖, 특히 미국(Google, Apple, Unity, Liftoff, RevenueCat)과 싱가포르 및 미국(Pangle, BIGO Ads), 싱가포르(InMobi), 스위스 및 러시아(Yandex)에서 데이터를 처리하며, 각 사의 그룹사 및 서비스 제공업체가 다른 국가에서 데이터에 접근할 수 있습니다. 이러한 이전은 수령인이 인증을 받은 경우 EU–US Data Privacy Framework에, 그 밖의 경우 유럽연합 집행위원회의 표준계약조항에 근거합니다.
 
 ## 보관 기간
 

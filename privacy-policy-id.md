@@ -1,6 +1,6 @@
 # Kebijakan Privasi
 
-*17 Desember 2026*
+*Terakhir diperbarui: 22 Desember 2026*
 
 Kebijakan Privasi ini menjelaskan bagaimana data pribadi diproses saat Anda menggunakan aplikasi seluler Flag Battle ("Aplikasi").
 
@@ -8,7 +8,7 @@ Kebijakan Privasi ini menjelaskan bagaimana data pribadi diproses saat Anda meng
 
 Pengendali yang bertanggung jawab atas pemrosesan data pribadi Anda adalah:
 
-**AlexJKL Oy** (Finlandia)
+**AlexJKL Oy** (Finlandia)  
 Email: [support@alexjkl.fi](mailto:support@alexjkl.fi)
 
 ## Data yang Disimpan di Perangkat Anda
@@ -21,12 +21,13 @@ Aplikasi menggunakan layanan berikut, yang memproses data seperti pengenal peran
 
 - **Unity LevelPlay** (Unity Technologies) — mediasi iklan: memilih jaringan iklan yang menayangkan setiap iklan dan mengukur iklan. Mengumpulkan ID iklan, informasi perangkat, interaksi iklan, dan diagnostik SDK. [Kebijakan Privasi Unity](https://unity.com/legal/privacy-policy)
 - **Google AdMob** — menayangkan dan mengukur iklan. Mengumpulkan ID iklan, informasi perangkat, interaksi iklan (klik, tayangan, iklan apa yang telah Anda lihat), dan diagnostik SDK. [Kebijakan Privasi Google](https://policies.google.com/privacy)
-- **Unity Ads** — menayangkan iklan melalui mediasi Unity LevelPlay atau AdMob. Mengumpulkan ID iklan, informasi perangkat, interaksi iklan, dan diagnostik SDK. [Kebijakan Privasi Unity](https://unity.com/legal/privacy-policy)
-- **Liftoff Monetize (Vungle)** — menayangkan iklan melalui mediasi Unity LevelPlay atau AdMob. Mengumpulkan ID iklan, informasi perangkat, interaksi iklan, dan diagnostik SDK. [Kebijakan Privasi Liftoff](https://liftoff.io/privacy-policy/)
-- **Pangle** (Bytedance Pte. Ltd., Singapura) — menayangkan iklan melalui mediasi Unity LevelPlay atau AdMob. Mengumpulkan ID iklan, alamat IP dan perkiraan lokasi yang diturunkan darinya, informasi perangkat, interaksi iklan, dan diagnostik SDK. [Kebijakan Privasi Pangle](https://www.pangleglobal.com/privacy/enduser-en)
+- **Unity Ads** — menayangkan iklan melalui mediasi Unity LevelPlay. Mengumpulkan ID iklan, informasi perangkat, interaksi iklan, dan diagnostik SDK. [Kebijakan Privasi Unity](https://unity.com/legal/privacy-policy)
+- **Liftoff Monetize (Vungle)** — menayangkan iklan melalui mediasi Unity LevelPlay. Mengumpulkan ID iklan, informasi perangkat, interaksi iklan, dan diagnostik SDK. [Kebijakan Privasi Liftoff](https://liftoff.io/privacy-policy/)
+- **Pangle** (Bytedance Pte. Ltd., Singapura) — menayangkan iklan melalui mediasi Unity LevelPlay. Mengumpulkan ID iklan, alamat IP dan perkiraan lokasi yang diturunkan darinya, informasi perangkat, interaksi iklan, dan diagnostik SDK. [Kebijakan Privasi Pangle](https://www.pangleglobal.com/privacy/enduser-en)
 - **InMobi** (InMobi Technology Services Pte. Ltd., Singapura) — menayangkan iklan melalui mediasi Unity LevelPlay. Mengumpulkan ID iklan, alamat IP dan perkiraan lokasi yang diturunkan darinya, informasi perangkat, interaksi iklan, dan diagnostik SDK. [Kebijakan Privasi InMobi](https://advertising.inmobi.com/privacy-policy)
 - **BIGO Ads** (Empathy Technology Pte. Ltd., Singapura) — menayangkan iklan melalui mediasi Unity LevelPlay. Mengumpulkan ID iklan, alamat IP dan perkiraan lokasi yang diturunkan darinya, informasi perangkat, interaksi iklan, dan diagnostik SDK. [Kebijakan Privasi BIGO Ads](https://www.bigossp.com/agreement/privacyPolicy)
 - **Yandex Ads** (Yandex Europe AG, Swiss) — menayangkan iklan melalui mediasi Unity LevelPlay. Mengumpulkan ID iklan, alamat IP, informasi perangkat (termasuk operator seluler), interaksi iklan, dan diagnostik SDK, termasuk laporan crash SDK-nya sendiri (Yandex AppMetrica). [Kebijakan Privasi Yandex Ads](https://yandex.com/legal/international_ads_privacy_policy/en/)
+- **Google User Messaging Platform** (Google) — menampilkan formulir persetujuan dan menyimpan pilihan Anda. Memproses informasi perangkat, alamat IP, dan pilihan yang Anda buat. [Kebijakan Privasi Google](https://policies.google.com/privacy)
 - **RevenueCat** — memproses pembelian langganan, menyimpan riwayat pembelian Anda, dan menetapkan ID pengguna aplikasi anonim. Di iOS, RevenueCat juga menerima atribusi iklan dari Apple (apakah Aplikasi diinstal dari kampanye Apple Ads, serta dari kampanye dan kata kunci mana) agar kami dapat mengukur iklan kami sendiri. [Kebijakan Privasi RevenueCat](https://www.revenuecat.com/privacy)
 - **Firebase (Google)**:
   - *Crashlytics* — laporan crash dan error: stack trace, versi sistem operasi, model perangkat, ID instalasi.
@@ -34,6 +35,8 @@ Aplikasi menggunakan layanan berikut, yang memproses data seperti pengenal peran
   - *Remote Config* — mengambil konfigurasi aplikasi dari server Google.
 
   [Kebijakan Privasi Google](https://policies.google.com/privacy)
+
+Saat dijalankan, Aplikasi menanyakan kepada **App Store** (Apple) atau **Google Play** (Google) versi Aplikasi yang terbaru, untuk memberi tahu Anda jika ada pembaruan. Seperti permintaan apa pun melalui internet, toko menerima alamat IP Anda dan informasi dasar perangkat; Aplikasi tidak mengirimkan pengenal apa pun bersama permintaan ini. [Kebijakan Privasi Apple](https://www.apple.com/legal/privacy/) · [Kebijakan Privasi Google](https://policies.google.com/privacy)
 
 Jaringan iklan bertindak sebagai pengendali independen atas data yang mereka kumpulkan atau, jika ketentuan mereka mengaturnya, sebagai pengendali bersama dengan kami (misalnya Pangle untuk pemrosesan tertentu berdasarkan Pasal 26 GDPR). Kebijakan privasi mereka, yang ditautkan di atas, menjelaskan pemrosesan tersebut secara rinci.
 
@@ -55,6 +58,7 @@ Dengan menggunakan mode streamer, Anda setuju untuk terikat pada [Persyaratan La
 | Pelaporan crash dan konfigurasi aplikasi | Kepentingan sah kami untuk menjaga Aplikasi tetap stabil dan berfungsi dengan baik (Pasal 6(1)(f)) |
 | Analitik penggunaan | Kepentingan sah kami untuk memahami dan meningkatkan Aplikasi (Pasal 6(1)(f)) |
 | Mengukur kampanye iklan kami sendiri (atribusi Apple Ads) | Kepentingan sah kami untuk mengetahui iklan mana yang membawa pengguna ke Aplikasi (Pasal 6(1)(f)) |
+| Memberi tahu Anda tentang pembaruan | Kepentingan sah kami untuk menjaga Aplikasi tetap mutakhir (Pasal 6(1)(f)) |
 | Membalas pesan Anda | Kepentingan sah kami untuk menanggapi Anda (Pasal 6(1)(f)) |
 | Mode streamer (membaca chat siaran YouTube Anda) | Pelaksanaan kontrak dengan Anda — fitur yang Anda aktifkan (Pasal 6(1)(b)); untuk penonton yang pesannya ditampilkan, kepentingan sah kami dalam menyediakan fitur tersebut (Pasal 6(1)(f)) |
 
@@ -62,11 +66,13 @@ Dengan menggunakan mode streamer, Anda setuju untuk terikat pada [Persyaratan La
 
 Di Wilayah Ekonomi Eropa, Inggris Raya, dan Swiss, Aplikasi meminta persetujuan Anda melalui formulir persetujuan Google sebelum iklan yang dipersonalisasi ditampilkan. Anda dapat mengubah atau menarik persetujuan kapan saja di Aplikasi melalui **Pengaturan → Opsi privasi iklan**. Penarikan persetujuan tidak memengaruhi pemrosesan yang dilakukan sebelumnya.
 
+Di beberapa negara bagian AS, Anda dapat menggunakan pengaturan yang sama untuk menolak penjualan atau pembagian data pribadi Anda untuk iklan.
+
 Di iOS, iklan yang dipersonalisasi juga memerlukan izin Anda melalui App Tracking Transparency, yang dapat Anda ubah di aplikasi Pengaturan iOS.
 
 ## Transfer Internasional
 
-Beberapa layanan di atas memproses data di luar Wilayah Ekonomi Eropa, khususnya di Amerika Serikat (Google, Unity, Liftoff, RevenueCat) serta di Singapura dan Amerika Serikat (Pangle, BIGO Ads), di Singapura (InMobi), serta di Swiss dan Rusia (Yandex), dan perusahaan grup serta penyedia layanan mereka dapat mengakses data dari negara lain. Transfer tersebut didasarkan pada EU–US Data Privacy Framework jika penerima tersertifikasi, atau pada Klausul Kontrak Standar Komisi Eropa.
+Beberapa layanan di atas memproses data di luar Wilayah Ekonomi Eropa, khususnya di Amerika Serikat (Google, Apple, Unity, Liftoff, RevenueCat) serta di Singapura dan Amerika Serikat (Pangle, BIGO Ads), di Singapura (InMobi), serta di Swiss dan Rusia (Yandex), dan perusahaan grup serta penyedia layanan mereka dapat mengakses data dari negara lain. Transfer tersebut didasarkan pada EU–US Data Privacy Framework jika penerima tersertifikasi, atau pada Klausul Kontrak Standar Komisi Eropa.
 
 ## Masa Penyimpanan
 
